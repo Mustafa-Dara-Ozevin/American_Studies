@@ -12,6 +12,6 @@ private/
 replit.nix
 /target
 /.nota/
-/books/*.epub
+*.epub
 /report.md
 site-gen/target/

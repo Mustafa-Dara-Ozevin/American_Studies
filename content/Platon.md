@@ -20,6 +20,7 @@ aliases:
 - [[Phaidon Diyaloğu]]
 - [[Platon Devlet]]
 - [[Parmenides Diyaloğu]]
+-  [[Şölen Diyaloğu]]
 ## Notes  
 - Bilgi sorumluluk getirir. Siyaset ile de uğraşmak ister ama Atina'daki çağın şartları buna izin vermez.
 	- 400'ler tiranlığı

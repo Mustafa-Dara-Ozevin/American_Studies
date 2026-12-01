@@ -17,6 +17,22 @@ pub struct EpubLinkTarget {
     pub cfi: Option<String>,
 }
 
+impl EpubLinkTarget {
+    pub fn clean_book_title(&self) -> String {
+        let file_name = self
+            .book_file
+            .rsplit(['/', '\\'])
+            .next()
+            .unwrap_or(&self.book_file);
+        let stem = if file_name.to_ascii_lowercase().ends_with(".epub") {
+            &file_name[..file_name.len() - 5]
+        } else {
+            file_name
+        };
+        stem.trim().to_string()
+    }
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct WikiLink {
     pub raw: String,
@@ -194,7 +210,14 @@ pub fn parse_epub_link_target(book_file: &str, fragment: Option<&str>) -> EpubLi
                 match k.trim() {
                     "p" | "page" => page = v.trim().parse::<usize>().ok(),
                     "ch" | "chapter" => chapter = Some(v.trim().to_string()),
-                    "cfi" => cfi = Some(v.trim().to_string()),
+                    "cfi" => {
+                        let raw_cfi = v.trim();
+                        let normalized = raw_cfi
+                            .strip_prefix("epubcfi(")
+                            .and_then(|s| s.strip_suffix(')'))
+                            .unwrap_or(raw_cfi);
+                        cfi = Some(normalized.to_string());
+                    }
                     _ => {}
                 }
             } else if let Some(rest) = part.trim().strip_prefix("epubcfi(") {
@@ -248,4 +271,39 @@ fn mask_inline_code_and_comments(line: &str) -> String {
         i += 1;
     }
     out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_epub_link_parsing_and_clean_title() {
+        let wl = parse_wikilink_inner(
+            String::new(),
+            "books/As I Lay Dying.epub#cfi=/6/14!/4/2/1:0&end=/6/14!/4/2/1:120|Gourd Water Scene",
+            false,
+            1,
+        )
+        .unwrap();
+        let epub = wl.epub.unwrap();
+        assert_eq!(epub.book_file, "books/As I Lay Dying.epub");
+        assert_eq!(epub.clean_book_title(), "As I Lay Dying");
+        assert_eq!(epub.cfi.as_deref(), Some("/6/14!/4/2/1:0"));
+        assert_eq!(epub.page, None);
+        assert_eq!(wl.alias.as_deref(), Some("Gourd Water Scene"));
+
+        let wrapped = parse_epub_link_target(
+            "books/Book.epub",
+            Some("cfi=epubcfi(/6/14!/4/2/1:0)&p=42&ch=Ch. 3"),
+        );
+        assert_eq!(wrapped.cfi.as_deref(), Some("/6/14!/4/2/1:0"));
+        assert_eq!(wrapped.page, Some(42));
+        assert_eq!(wrapped.chapter.as_deref(), Some("Ch. 3"));
+        assert_eq!(wrapped.clean_book_title(), "Book");
+
+        let bare = parse_epub_link_target("Book.epub", Some("epubcfi(/6/4!/2)"));
+        assert_eq!(bare.cfi.as_deref(), Some("/6/4!/2"));
+        assert_eq!(bare.clean_book_title(), "Book");
+    }
 }

@@ -1,5 +1,5 @@
 use crate::config::SiteConfig;
-use crate::parser::parse_wikilink_inner;
+use crate::parser::{parse_wikilink_inner, EpubLinkTarget};
 use crate::slug::{
     normalize_lookup_key, slug_anchor, sluggify_segment, url_encode_path,
 };
@@ -151,10 +151,17 @@ fn preprocess_obsidian_markdown(body: &str, index: &VaultIndex, base_url_path: &
             }
             let inner_md = inner_lines.join("\n");
             let inner_html = render_markdown_with_heading_ids(&inner_md);
+            let preprocessed_title = preprocess_inline_syntax(&callout_title, index, base_url_path);
+            let rendered_title_html = render_markdown_with_heading_ids(&preprocessed_title);
+            let trimmed_title = rendered_title_html.trim();
+            let title_html = trimmed_title
+                .strip_prefix("<p>")
+                .and_then(|s| s.strip_suffix("</p>"))
+                .unwrap_or(trimmed_title);
             out.push_str(&format!(
                 "\n<div class=\"nota-callout nota-callout-{}\">\n<div class=\"nota-callout-title\">{}</div>\n<div class=\"nota-callout-body\">{}</div>\n</div>\n\n",
                 html_escape(&callout_type),
-                html_escape(&callout_title),
+                title_html,
                 inner_html
             ));
             continue;
@@ -178,7 +185,17 @@ fn parse_callout_header(trimmed: &str) -> Option<(String, String)> {
         return None;
     }
     let callout_type = raw_type.to_ascii_lowercase();
-    let after_close = after_open[close_idx + 1..].trim();
+    let after_bracket = &after_open[close_idx + 1..];
+    let after_fold = if let Some(rest) = after_bracket.strip_prefix('+').or_else(|| after_bracket.strip_prefix('-')) {
+        if rest.is_empty() || rest.starts_with(char::is_whitespace) {
+            rest
+        } else {
+            after_bracket
+        }
+    } else {
+        after_bracket
+    };
+    let after_close = after_fold.trim();
     let title = if after_close.is_empty() {
         let mut chars = callout_type.chars();
         match chars.next() {
@@ -189,6 +206,29 @@ fn parse_callout_header(trimmed: &str) -> Option<(String, String)> {
         after_close.to_string()
     };
     Some((callout_type, title))
+}
+
+fn format_epub_chip(epub_loc: &EpubLinkTarget, alias: Option<&str>) -> String {
+    let book_title = epub_loc.clean_book_title();
+    let loc_badge = match (epub_loc.chapter.as_deref(), epub_loc.page) {
+        (Some(ch), Some(p)) => format!("{}, s. {}", ch, p),
+        (None, Some(p)) => format!("s. {}", p),
+        (Some(ch), None) => ch.to_string(),
+        (None, None) => "EPUB".to_string(),
+    };
+    let visible_label = match alias.map(str::trim).filter(|a| !a.is_empty()) {
+        Some(a) => a.to_string(),
+        None if epub_loc.page.is_some() || epub_loc.chapter.is_some() => {
+            format!("{} ({})", book_title, loc_badge)
+        }
+        None => book_title.clone(),
+    };
+    let tooltip = format!("{} ({})", book_title, loc_badge);
+    format!(
+        "<span class=\"nota-epub-chip\" title=\"{}\">📖 {}</span>",
+        html_escape(&tooltip),
+        html_escape(&visible_label)
+    )
 }
 
 fn url_prefix(base_url_path: &str) -> String {
@@ -282,7 +322,7 @@ fn preprocess_inline_syntax(line: &str, index: &VaultIndex, base_url_path: &str)
                 if let Some(wl) = parse_wikilink_inner(String::new(), inner, is_embed, 1) {
                     let target = wl.target;
                     let subpath = wl.heading;
-                    let display = wl.alias.unwrap_or_else(|| {
+                    let display = wl.alias.clone().unwrap_or_else(|| {
                         if target.is_empty() {
                             subpath.clone().unwrap_or_default()
                         } else if let Some(ref sub) = subpath {
@@ -293,16 +333,7 @@ fn preprocess_inline_syntax(line: &str, index: &VaultIndex, base_url_path: &str)
                     });
 
                     if let Some(epub_loc) = wl.epub {
-                        let page_badge = epub_loc
-                            .page
-                            .map(|p| format!("s. {}", p))
-                            .unwrap_or_else(|| "EPUB".to_string());
-                        out.push_str(&format!(
-                            "<span class=\"nota-epub-chip\" title=\"{} ({})\">📖 {}</span>",
-                            html_escape(&epub_loc.book_file),
-                            html_escape(&page_badge),
-                            html_escape(&display)
-                        ));
+                        out.push_str(&format_epub_chip(&epub_loc, wl.alias.as_deref()));
                     } else if is_embed {
                         let key = normalize_lookup_key(&target);
                         if let Some(asset_rel) = index.asset_lookup.get(&key) {
@@ -1283,6 +1314,37 @@ mod tests {
         assert!(math_moc_html.contains("toggleNav("));
         let css = fs::read_to_string(out_dir.join("styles.css")).unwrap();
         assert!(css.contains("body.nav-open .nota-explorer"));
+
+        let _ = fs::remove_dir_all(&tmp);
+    }
+
+    #[test]
+    fn test_epub_chip_and_callout_header_rendering() {
+        let tmp = std::env::temp_dir().join(format!("site-gen-epub-test-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&tmp);
+        fs::create_dir_all(&tmp).unwrap();
+        fs::write(
+            tmp.join("As I Lay Dying.md"),
+            "- [[books/As I Lay Dying.epub#cfi=/6/14!/4/2/1:0&end=/6/14!/4/2/1:120|Gourd Water Scene]]\n\
+             - [[books/As I Lay Dying.epub#cfi=/6/14!/4/2/1:0&end=/6/14!/4/2/1:120]]\n\
+             - [[books/As I Lay Dying.epub#cfi=/6/14!/4/2/1:0&p=42&ch=Ch. 3]]\n\n\
+             > [!quote] [[books/As I Lay Dying.epub#cfi=/6/14!/4/2/1:0|Ch. 3]]\n> Excerpt.\n\n\
+             > [!quote]- [[books/As I Lay Dying.epub#cfi=/6/14!/4/2/1:0|Ch. 4]]\n> Folded.\n",
+        )
+        .unwrap();
+
+        let index = VaultIndex::scan(&tmp, &VaultConfig::default()).unwrap();
+        let raw = fs::read_to_string(tmp.join("As I Lay Dying.md")).unwrap();
+        let html = render_note_to_html_fragment(&raw, 0, &index, "");
+
+        assert!(html.contains("<span class=\"nota-epub-chip\" title=\"As I Lay Dying (EPUB)\">📖 Gourd Water Scene</span>"));
+        assert!(html.contains("<span class=\"nota-epub-chip\" title=\"As I Lay Dying (EPUB)\">📖 As I Lay Dying</span>"));
+        assert!(html.contains("<span class=\"nota-epub-chip\" title=\"As I Lay Dying (Ch. 3, s. 42)\">📖 As I Lay Dying (Ch. 3, s. 42)</span>"));
+        assert!(!html.contains("/6/14!"));
+        assert!(!html.contains("books/As I Lay Dying.epub"));
+        assert!(html.contains("<div class=\"nota-callout-title\"><span class=\"nota-epub-chip\" title=\"As I Lay Dying (EPUB)\">📖 Ch. 3</span></div>"));
+        assert!(html.contains("<div class=\"nota-callout-title\"><span class=\"nota-epub-chip\" title=\"As I Lay Dying (EPUB)\">📖 Ch. 4</span></div>"));
+        assert!(!html.contains("nota-unresolved"));
 
         let _ = fs::remove_dir_all(&tmp);
     }

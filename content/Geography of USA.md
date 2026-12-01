@@ -89,7 +89,7 @@ Route 66
 [[Mark Twain]] => Missisippi movement,
 
 
-[[Willian Faulkner]] => The south as memory history and regional identity
+[[William Faulkner]] => The south as memory history and regional identity
 
 ---  
 

@@ -39,7 +39,7 @@ Sokrates **Anamnesis**(**Hatırlama kuramı**): Bu bizim yaşadığımız ilk ya
 - [[Platon]] [[Phaidon Diyaloğu]] ve [[Menon Diyaloğu]]'nda Hipotetik yöntemi geometriye benzetir. 
 - [[Platon Devlet]] diyaloğunda bunu genişleterek varsayımda kalınmaması ve buradan yola çıkarak temel nedenleri bulmamız gerektiğini savunur. 
 - Düzenli bir dünyada yaşıyorsak Niçin sorusunun cevabı her zaman "İyilik ideası"(teleolojik)tir 
-- Hipotetikto Deductio
+- Hipotetikto Deductio[^1]
 
 
 ### İdealarin özellikleri
@@ -65,3 +65,5 @@ Sokrates **Anamnesis**(**Hatırlama kuramı**): Bu bizim yaşadığımız ilk ya
 - İlk önce şeyin kendi halindeki özünü bulmak  gereklidir. 
 - **Menon Paradoksu**: Bilmeye nereden başlayacağız? Önce X'in tanımını bilmemiz gerekiyor ama Y olmadan X'i bilemeyiz.
 
+
+[^1]: Hipotetik dedüksiyon
