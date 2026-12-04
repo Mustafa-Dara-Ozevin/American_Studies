@@ -1,11 +1,11 @@
 ---
 epub-source: books/As_I_Lay_Dying.epub
 created: 2026-12-04
-progress-percent: 0.0918918918918919
-progress-cfi: "epubcfi(/6/6!/4/622/2/3:316)"
-progress-chapter: Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm
-last-read: 2026-12-04T07:54:13.498Z
-reading-time: 41m 31s
+progress-percent: 0.17297297297297298
+progress-cfi: "epubcfi(/6/8!/4/688/2/1:0)"
+progress-chapter: Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm
+last-read: 2026-12-04T08:45:12.480Z
+reading-time: 1h 13m 49s
 ---
 
 # «As_I_Lay_Dying» excerpts
@@ -14,6 +14,7 @@ reading-time: 41m 31s
 ## Table of contents
 
 - [[#Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm|Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm]]（9）
+- [[#Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]（4）
 <!-- ob-epub-chapter-toc-end -->
 
 <!-- ob-epub-chapter-body-start -->
@@ -83,4 +84,38 @@ reading-time: 41m 31s
 
 > [!ob-epub|purple] [[books/As_I_Lay_Dying.epub#cfi=/6/6!/4/136/2/1:145&end=/6/6!/4/136/2/1:288|Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm]]
 > if ironed it ever was. Maybe it will reveal her blindness to her, laying there at the mercy and the ministration of four men and a tom-boy girl
+
+
+---
+
+
+## Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/256/2/1:0&end=/6/8!/4/262/2/1:135|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> "Poor Anse," I say. "She kept him at work for thirty-odd years. I reckon she is tired."
+> 
+> "And I reckon she'll be behind him for thirty years more," Kate says. "Or if it aint her, he’ll get another one before cotton-picking."
+
+
+---
+
+
+> [!ob-epub|red] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/484/2/1:0&end=/6/8!/4/490/2/3:84|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> He has been to town this week: the back of his neck is trimmed close, with a white line between hair and sunburn like a joint of white bone. He has not once looked back.
+> 
+> "Jewel," I say. Back running, tunnelled between the two sets of bobbing mule ears, the road vanishes beneath the wagon as though it were a ribbon and the front axle were a spool. "Do you know she is going to die, Jewel?"
+
+
+---
+
+
+> [!ob-epub|red] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/508/2/1:0&end=/6/8!/4/508/2/1:375|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> The sun, an hour above the horizon, is poised like a bloody egg upon a crest of thunderheads; the light has turned copper: in the eye portentous, in the nose sulphurous, smelling of lightning. When Peabody comes, they will have to use the rope. He has pussel-gutted himself eating cold greens. With the rope they will haul him up the path, balloon-like up the sulphurous air.
+
+
+---
+
+
+> [!ob-epub|purple] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/346/2/5:149&end=/6/8!/4/346/2/11:152|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> He makes it longways, like a road or a horse or a wagon, but when He aims for something to stay put, He makes it up-and-down ways, like a tree or a man. And so he never aimed for folks to live on a road, because which gets there first, I says, the road or the house? Did you ever know Him to set a road down by a house? I says. No you never, I says, because it's always men cant rest till they gets the house set where everybody that passes in a wagon can spit in the doorway, keeping the folks restless and wanting to get up and go somewheres else when He aimed for them to stay put like a tree or a stand of corn. Because if He'd a aimed for man to be always a-moving and going somewheres else, wouldn't He a put him longways on his belly, like a snake? It stands to reason He would.
 <!-- ob-epub-chapter-body-end -->

@@ -108,6 +108,80 @@ Cora's unverbalized level is like a priest giving a sermon
 - Dewey had to exprereince sexuality without having the words to express it. Rape?
 - Sack is filled = pregnant
 
+### Tull
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/256/2/1:0&end=/6/8!/4/262/2/1:135|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> "Poor Anse," I say. "She kept him at work for thirty-odd years. I reckon she is tired."
+> 
+> "And I reckon she'll be behind him for thirty years more," Kate says. "Or if it aint her, he’ll get another one before cotton-picking."
+
+### Anse 
+
+> [!ob-epub|purple] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/346/2/5:149&end=/6/8!/4/346/2/11:152|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> He makes it longways, like a road or a horse or a wagon, but when He aims for something to stay put, He makes it up-and-down ways, like a tree or a man. And so he never aimed for folks to live on a road, because which gets there first, I says, the road or the house? Did you ever know Him to set a road down by a house? I says. No you never, I says, because it's always men cant rest till they gets the house set where everybody that passes in a wagon can spit in the doorway, keeping the folks restless and wanting to get up and go somewheres else when He aimed for them to stay put like a tree or a stand of corn. Because if He'd a aimed for man to be always a-moving and going somewheres else, wouldn't He a put him longways on his belly, like a snake? It stands to reason He would.
+
+- Belives that Road brings bad luck. If God aimed that people should move He would make them horizontal like snake. 
+- Resists change 
+
+### Darl 
+
+> [!ob-epub|red] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/484/2/1:0&end=/6/8!/4/490/2/3:84|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> He has been to town this week: the back of his neck is trimmed close, with a white line between hair and sunburn like a joint of white bone. He has not once looked back.
+> 
+> "Jewel," I say. Back running, tunnelled between the two sets of bobbing mule ears, the road vanishes beneath the wagon as though it were a ribbon and the front axle were a spool. "Do you know she is going to die, Jewel?"
+
+
+
+> [!ob-epub|red] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/508/2/1:0&end=/6/8!/4/508/2/1:375|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> The sun, an hour above the horizon, is poised like a bloody egg upon a crest of thunderheads; the light has turned copper: in the eye portentous, in the nose sulphurous, smelling of lightning. When Peabody comes, they will have to use the rope. He has pussel-gutted himself eating cold greens. With the rope they will haul him up the path, balloon-like up the sulphurous air.
+
+
+#### Vladimir Kush and Egg
+![[Pasted image 20261204113445.png]]
+
+- Eggs are symbol of fertility and decay
+- Lakes, Nature, man, constructions 
+![[Pasted image 20261204113557.png]]
+
+
+![[Pasted image 20261204113614.png]]
+
+![[Pasted image 20261204113652.png]]
+
+![[Pasted image 20261204113716.png]]
+
+![[Pasted image 20261204113749.png]]
+
+passing of a mother
+
+
+
+#### Addie Bundren as a Fish
+
+![[Pasted image 20261204114159.png]]
+
+![[Pasted image 20261204114226.png]]
+
+![[Pasted image 20261204114234.png]]
+### Surrealism and Faulkner
+- [[Gertrude Stein]] calls herself a verbal portraitist.
+
+***The representation of inner reality:***
+- Faulkner's unverbalized level is similar to surrealists pursuit of expressing a deeper and elemental truth beyond the conscious perception level. 
+- This creates a surrealist construction of reality in which conscious and unconscious realms of experience are completely united, so that the world of dream and fantasy joins the everyday rational world in an absolute reality 
+
+***Use of interior or symbolic landscape:***
+- The world is moved "inside" structured symbolically or metaphorically
+- Realist mode: metonymy or contiguity 
+- Modernist: based on metaphor and substitution 
+- Thus, the exterior world becomes the reflection of the interior; perception extends beyond sight/vision
+
+***Time is moved into the interior as well:***
+- Time becomes psychological time(time as innerly experienced) or symbolic time. Not the historical or railway time of realism. Time is used more complexly as a structuring device through a movement backwards and forwards through time, the juxtaposing of events of different times, and so forth.
+
+
+
+
 ### Marry Rose - William Faulkner guide
 
 3 Levels of language: 
@@ -119,3 +193,4 @@ Cora's unverbalized level is like a priest giving a sermon
 - [[Lacanian Theory]] 
 
 - [ ] Faulkner's Heart in Conflict
+- [ ] Asya Altuğ Faulkner Papers
