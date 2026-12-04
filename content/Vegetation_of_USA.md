@@ -12,7 +12,7 @@ aliases:
 ## Summary  
 How different plants adpat to different types of geography and cliamte 
 ## Notes  
-- from artic conditions of Antartica to humid air of Florida 
+- from artic conditions of Antartica to humid air of [[Florida]] 
 - Why it is diverse:
 	- Large area
 	- Different climates
@@ -31,8 +31,8 @@ How different plants adpat to different types of geography and cliamte
 - Birch
 
 ### Pacific Northwest
-- Washington
-- Oregon
+- [[Washington]]
+- [[Oregon]]
 - High precipition
 - Mild temperatures
 - Dense foresrst
@@ -70,7 +70,7 @@ How different plants adpat to different types of geography and cliamte
 
 
 ### Tropical & Subtropical Vegetation
-- Florida and Hawaii
+- Florida and [[Hawaii]]
 - resistance to heat, moist and salt
 
 ### Californio

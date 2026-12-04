@@ -10,7 +10,7 @@ aliases:
 # Realist thinking  
   
 ## Summary  
-Is the dominant approach in [[Global_Politics_MOC||Global politics]] [[Macchiavelli]] and [[Hobbes]] are founding father of [[Realist thinking]]: [[Macchiavelli]] claimed state of nature was anarchy and war of every many against every man. and in this all out war there can be no injustice since there is no central power.
+Is the dominant approach in [[Global_Politics_MOC|Global politics]] [[Machiavelli|Macchiavelli]] and [[Thomas Hobbes|Hobbes]] are founding father of [[Realist thinking]]: [[Machiavelli|Macchiavelli]] claimed state of nature was anarchy and war of every many against every man. and in this all out war there can be no injustice since there is no central power.
 
 ## Notes  
 - You can't trust any other country. Only thing that matters is power

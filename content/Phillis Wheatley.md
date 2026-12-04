@@ -30,4 +30,4 @@ One of [[18th century female voice]]s. An ex-slave. First African american woman
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_Poetry_MOC]]

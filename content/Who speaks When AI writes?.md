@@ -8,7 +8,7 @@ tags:
 
 # Artificial intelligence as functional trickster in cultural production
 
-Henriata Krupa
+[[Henriata Krupa]]
 
 
 # Opening Question

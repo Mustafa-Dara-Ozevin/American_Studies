@@ -1,6 +1,6 @@
 
 ### Eros
-Platon: Siz Eros'u tanrıça sanıyorsunuz ama o aslında Daimon
+[[Platon]]: Siz [[Eros]]'u tanrıça sanıyorsunuz ama o aslında Daimon
 
 Guti'ye göre:
 Musevi dinler => Tanrı Cömertlik
@@ -17,4 +17,4 @@ Sevginin gizemleri: Bİr insanın ulaşabileceği sevginin en derin gizemerli ne
 - En üstün güzelliğe ulaşmaya çalışır
 - Yerde veya gökte değil kendi kendinde güzelliği arar. autho kath hauto
 
-Platoya göre güzel bilgi ve iyi aynı şeydir. Aristoya göre ayrıdır. 
+Platoya göre güzel bilgi ve iyi aynı şeydir. [[Aristotle|Aristo]]ya göre ayrıdır. 

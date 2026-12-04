@@ -10,7 +10,7 @@ aliases:
 # Allen Ginsberg and Howl  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Allen Ginsberg's poem *Howl* offers a sharp societal critique, addressing themes of madness, sexual identity, and the alienation of his generation. Its publication led to an obscenity court case that drew the attention of writers, journalists, and scholars across America.  
 ## Notes  
 > I saw the best minds of my generation destroyed by madness, starving hysterical naked,  
 > dragging themselves through the negro streets at dawn looking for an angry fix,

@@ -1,4 +1,4 @@
-Platon'un Bilgi felsefesine yaklaşımdan bir kırım noktasıdır. Bundan önce hep Aporia'da dururken burada kesin bilgi nedir nasıl ulaşılabilir üzerine net bir şekilde gidiyor. Bunun nedeni Önceki [[Sokratik Diyaloglar]]'da bilgi felfesinin temelini oluşturan metafizik Platon tarafından oturturlmadığı için olabilir.
+Platon'un Bilgi felsefesine yaklaşımdan bir kırım noktasıdır. Bundan önce hep [[Aporia]]'da dururken burada kesin bilgi nedir nasıl ulaşılabilir üzerine net bir şekilde gidiyor. Bunun nedeni Önceki [[Sokratik Diyaloglar]]'da bilgi felfesinin temelini oluşturan metafizik Platon tarafından oturturlmadığı için olabilir.
 
 
 ### Tema = Bilginin Ontolojik temelleri
@@ -19,7 +19,7 @@ Sokrates **Anamnesis**(**Hatırlama kuramı**): Bu bizim yaşadığımız ilk ya
 
 ### Gidişat
 
-- Sokrates: Sen "_____"'tensin Atinada erdemi bilen kalmadı bilen herkes oraya taşındı. Sen Gorgias'ın öğrencisisisin sen söyle
+- Sokrates: Sen "_____"'tensin [[Atina]]da erdemi bilen kalmadı bilen herkes oraya taşındı. Sen [[Gorgias]]'ın öğrencisisisin sen söyle
 - Gorgias: Erkek erdemleri: Polisi yönetmek savaşmak, Kadınların: Evi yönetmek, Çocukların: İtaat etmek
 - [[Sokrates]]: Ben sana arı nedir diye sordum sen bana arı türleri saydın. Ben arının ne olduğunu istiyorum. (Auto Kath Hauto)
 - Menon: Öncelikle ==kişi ne olduğunu hiç bilmediği şeyi nasıl araştırabilir? Kişi bilmediği şeylerden hangisini araştırmanın nesnesi olarak belirleyecek? Hadi diyelim ki bir bilgiye denk geldi bunu önceden bilemediği ve araştıyor olduğunu nasıl bilecek?== 
@@ -61,7 +61,7 @@ Sokrates **Anamnesis**(**Hatırlama kuramı**): Bu bizim yaşadığımız ilk ya
 - Erkek, kadın yönetirlen adil ve ölçülü olmalıdır. O zaman adil ve ölçülü ol dediğimizde diğerlerine gerek kalmaz. 
 - Erdem Öğretilebilir mi? Eğer Erdem Bilgi ise öğretilebilir.
 - ===X Y'dir=== Yüklemleme. Ne tarz yüklemlemeler şeyin tanımını verir.
-- ***İçlem*** ***Kaplam*** farkı.
+- ***[[İçlem]]*** ***[[Kaplam]]*** farkı.
 - İlk önce şeyin kendi halindeki özünü bulmak  gereklidir. 
 - **Menon Paradoksu**: Bilmeye nereden başlayacağız? Önce X'in tanımını bilmemiz gerekiyor ama Y olmadan X'i bilemeyiz.
 

@@ -10,7 +10,7 @@ aliases:
 # Svylia Plath's Poems and Style  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Writing during the rise of [[Confessional Poetry]], Sylvia Plath's style combines a first-person confessional voice, dark and shocking imagery, and an intense emotional tone of anger and frustration to explore mental health, death, and suffering. Critic [[M. D. Uroff]] argues that her poems are not purely confessional, as Plath constructs distinct characters who confess.  
 ## Notes  
 
 - She wrote during the rise of Confessional Poetry which focuses on personal issues, mental health, death, suffering 
@@ -32,4 +32,4 @@ Slyvia Plath Reads "Daddy"
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Literature_MOC]]

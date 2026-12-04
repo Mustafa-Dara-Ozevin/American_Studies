@@ -13,12 +13,12 @@ Modo (*new* in latin) => modernus => Modern(*Current* in latin) => Modernity(soc
 
 Enes Batur Modernist Zihin
 
-1930's *High modernism* especially in the American literature => return to realism with the [[Great Depression]]
+1930's *High modernism* especially in the American literature => return to [[Realism|realism]] with the [[Great Depression]]
 
 
 # Modernism
 
-as an international art covers many avant-grande styles like surrealism, futurism, Surrealism, Impressionism(only for writing). **Modernism is international**. Fore bearers were [[Darwin]], [[Nietzsche]] and [[Marx]], it's intellectual guru was Freud.
+as an international art covers many avant-grande styles like surrealism, futurism, Surrealism, [[Impressionist|Impressionism]](only for writing). **Modernism is international**. Fore bearers were [[Darwin]], [[Nietzsche]] and [[Marx]], it's intellectual guru was [[Freud]].
 
 ## Historical background
 
@@ -27,13 +27,13 @@ emergence of *New Women*, the peak and downturn of British Empire, unprecedented
 
 # Modernity
 
-First used by *Baudelaire* in the mid 19th century:
+First used by *[[Charles Baudelaire|Baudelaire]]* in the mid 19th century:
 - Industrialization
 - Urbanization
 - Secularization
 certain new understanding of *space* and *time*: Disintegration and reformation, Fragmentation and rapid change. **Chaos** and **cultural revolution**.
 
-Differently theorized by Emile Durkheim, Max Weber, Ferdinand Tönnies
+Differently theorized by [[Émile Durkheim|Emile Durkheim]], [[Max Weber]], [[Ferdinand Tönnies]]
 
 Durkheim: Division of labour
 Weber: Disenchanment of a rationalized world
@@ -41,6 +41,6 @@ Tönnies: From Close-knit rural community, The **Gemeinschaft**, to the heterodo
 
 ## Critical Schools and writers in the first half of 20th century
 
-The Frankfurt School of Critical Theorist:
+The [[Frankfurt School]] of Critical Theorist:
 
-[[Theodor Adorno]], Max Horkheimer and Walter Benjamin 
+[[Theodor Adorno]], [[Horkheimer|Max Horkheimer]] and [[Walter Benjamin]] 

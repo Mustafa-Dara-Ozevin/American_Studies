@@ -9,7 +9,7 @@ tags:
 # Inter-war period outside America
 
 After ww1 interwar period started. 
-initial years = Roaring 20's promising techonlogies, Democracy prevailed, art surged. However Treaty of versailles paved the road for a bew war bt agravating germany nationalist
+initial years = Roaring 20's promising techonlogies, Democracy prevailed, art surged. However [[Treaty of Versailles|Treaty of versailles]] paved the road for a bew war bt agravating germany nationalist
 
 Great depression = economic crisin exposed the vulnerability and gave rise to totalitarian regimes. 
 
@@ -26,7 +26,7 @@ Great depression = economic crisin exposed the vulnerability and gave rise to to
 - Draconian terms
 - Vast swathes of Russian terrotiry was ceded to central powers
 - Poland and Ukraine gained independence
-- Lenin's pragmatic approach prevailed
+- [[Vladimir Lenin|Lenin]]'s pragmatic approach prevailed
 
 Geopolitacal implications were profound as New independent lands become a war ground
 

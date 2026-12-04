@@ -16,14 +16,14 @@ tags:
 - [[Ferdinand De Saussure]]: diakronik vs senkronik. Dilin tairihine değil yapısına bakmak önemlidir 
 - Ayrıca dili öznenin müdahalesinden kurtarmak
 
-> Diller cahil insanlar tarafından belirsiz bir tarihte kurulmuştur. - John Locke 
+> Diller cahil insanlar tarafından belirsiz bir tarihte kurulmuştur. - [[John Locke]] 
 
 
 - ==Langue== - Yapısal, günlük kullanım imkanını sağlayan yapı. Senkronik araştırmaya tabii tutabilecek kısım. Organik olarak özneden bağımsız değişir
 - ==Parole==  - Günlük kullanım 
 - Sentakstan oluşan karşıtlıklar sistemi
 
-###  Nom Nom Choomsky 
+###  [[Noam Chomsky|Nom Nom Choomsky]] 
 
 - Dillerdeki farklılıklar yerine ortaklıklara odaklanıyor
 - ==Evrensel Dil/Gramer== kuramı

@@ -7,10 +7,10 @@ tags:
 
 
 
-- WW 2
-- Cold war
+- [[World War 2|WW 2]]
+- [[Cold War|Cold war]]
 - Nuclear fear
-- Korean War
+- [[Korean War]]
 - Fast Food chains
 - Golden age of Television
 - Social System:
@@ -19,5 +19,5 @@ tags:
 
 - *Sylvia Plath (Lady Lazarus)*:
 
-Bell jar: Fracture between polished *American Dream* and individual's **inner alienation**
+[[The Bell Jar|Bell jar]]: Fracture between polished *[[American Dream]]* and individual's **inner alienation**
 

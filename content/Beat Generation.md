@@ -10,7 +10,7 @@ aliases:
 # Beat Generation  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+The Beat Generation emerged in opposition to American conformity, championing spontaneous writing encapsulated by the motto "First thought is the best thought." Key figures and works associated with this movement include Allen Ginsberg, [[Jack Kerouac]] (*On the Road*), Arthur Miller, and J.D. Salinger (*The Catcher in the Rye*).  
 ## Notes  
 - [[Beat Generation]]:
 	- Opposed American Conformity which resulted as a

@@ -10,10 +10,9 @@ aliases:
 # Baby Boom  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+The Baby Boom was a dramatic surge in the [[United States|U.S.]] birth rate between 1946 and 1964 following [[World War 2]], producing roughly 76 million births. Fueled by postwar optimism, economic prosperity in the [[Affluent Society]], and suburban expansion supported by the [[GI Bill]], this generation reshaped American education, [[Consumerism]], and youth culture in the decades that followed.
 ## Notes  
-- [[Baby Boom]]
-    
+  
 ---  
 
 ### **Related:**    

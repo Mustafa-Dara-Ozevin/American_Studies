@@ -2,7 +2,7 @@
 title: "Anthisthenes"
 tags:
 aliases:
-  - "[]"
+  - Antisthenes
 ---
 
   ---  

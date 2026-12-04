@@ -15,17 +15,17 @@ Social media is a general name for forms of electronic communication through whi
 ## Notes  
 
 - 1997: *Six Degrees* => **First** Social Network
-- 2000s: Rise of *Myspace*, *Facebook*, *Youtube*
+- 2000s: Rise of *Myspace*, *[[Facebook]]*, *[[YouTube|Youtube]]*
 - 2010-today: 
 	- Mobile First platforms
 	- influencer culture
-	- *Tiktok* boom
+	- *[[TikTok|Tiktok]]* boom
 - 2018 [[Barrack Obama]] presidential campaign effectively used Social Media
 ### American Cultural Values & Social Values
 
 - **Individualism**: Personalized profiles and content
 - **Freedom of Speech**: Debates over ==censorship vs Free Speech==
-- **Consumerism**: Targeted advertising + influencer marketing
+- **[[Consumerism]]**: Targeted advertising + influencer marketing
 - **Celebrity Culture**: Social media creates ==micro-celebrities== and ==localized fame==
 
 ### Psychological and Social Impacts

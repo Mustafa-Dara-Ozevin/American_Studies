@@ -7,7 +7,7 @@ African American Heritage, Music and Cultural identity:
 
 
 ### [[Black Broadway]]
-- U street 
+- [[U Street|U street]] 
 - [[Howard University]] helped sustain Black education and intellectual cukture
 - [[Duke Ellington]]
 
@@ -37,5 +37,5 @@ African American Heritage, Music and Cultural identity:
 
 
 ### Festivals and Shared Rituals
-- National Cherry Blossom Festival
-- Smithsonian Folklife Festival
+- [[National Cherry Blossom Festival]]
+- [[Smithsonian Folklife Festival]]

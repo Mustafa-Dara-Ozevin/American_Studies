@@ -10,7 +10,7 @@ aliases:
 # Julius & Rosenberg  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Julius and Ethel Rosenberg were executed in 1953 after being accused of atomic espionage. Their case is a notable event in midcentury [[Cold War]] American history.  
 ## Notes  
 [[Julius & Rosenberg]] execution in 1953
 - accused to atomic espionage
@@ -19,4 +19,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_History_MOC]]

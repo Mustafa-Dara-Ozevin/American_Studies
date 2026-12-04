@@ -16,7 +16,7 @@ aliases:
 - It can influence the plot, characters, atmosphere an d meaning of the story
 - A strong setting feels like an essential part of the story rather than just a background
 
-| Harry Potter                                                  | Wuthering heights                                                    |
+| [[Harry Potter]]                                                  | [[Wuthering Heights|Wuthering heights]]                                                    |
 | ------------------------------------------------------------- | -------------------------------------------------------------------- |
 | Hogwarts is a school of magic in a fantastical world          | The landscape reflects the novel2s emotional intenisty and isolation |
 | The magical setting makes the extraordinary events believable | Place is closely connected the characters and conflict               |

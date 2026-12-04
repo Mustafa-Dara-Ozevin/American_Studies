@@ -10,7 +10,7 @@ aliases:
 # Sokrates Dönemi Şartlar  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+[[Sokrates]] dönemi [[Atina]]'sında yönetim biçimi, klanlara dayalı aristokratik yapı ve *Paideia* adı verilen yurttaşlık eğitiminden [[Drakon]] ve [[Solon]]'un reformlarıyla halk meclislerine doğru evrilmiştir. Tiranlık sonrası kurulan demokrasi (Isonomia ve Isegoria), aristokrasinin mirasa dayalı hakikat anlayışının yerine söz söyleme, ikna ve kanaatlerin (doxa) yarışını getirmiştir.  
 ## Notes  
 - Atina'nın önemi
 - Erken dönemde rejim problemleri var: Site devletler nasıl yönetilmeli

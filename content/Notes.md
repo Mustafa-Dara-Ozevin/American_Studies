@@ -5,5 +5,5 @@ tags:
   - novel
 ---
 
-Washington Irving - Mohammed
+[[Washington Irving]] - [[Mohammed]]
 

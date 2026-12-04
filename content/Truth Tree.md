@@ -12,7 +12,7 @@ aliases:
 # Truth Table  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This note contains worked truth-tree (analytic tableau) proofs for propositional logic arguments across multiple difficulty levels. Each tree tests argument validity by negating the goal and checking whether all branches close with contradictions (`×`) or yield a counterexample (`o`).  
 ## Notes  
 
 ```tree
@@ -164,4 +164,4 @@ verdict: valid (all branches closed ×)
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Sembolik_mantık_MOC]]

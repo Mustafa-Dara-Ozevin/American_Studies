@@ -10,7 +10,7 @@ aliases:
 # Crisis in the Little Rock, Arkansas 1957  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+After school segregation was declared illegal, nine students were barred from attending a segregated school in Little Rock, Arkansas in 1957. The National Guard was sent to protect the students.  
 ## Notes  
 - Segregation in schools declared illegal 
 - 9 students barred from attending a segregated school

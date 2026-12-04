@@ -4,7 +4,7 @@ tags:
   - philosophy
 ---
 
-Kant tarafından yapılmış bir sınıflandırma
+[[Kant]] tarafından yapılmış bir sınıflandırma
 
 1. Kozmolojik Kanıt
 2. Teleolojik Kanıt

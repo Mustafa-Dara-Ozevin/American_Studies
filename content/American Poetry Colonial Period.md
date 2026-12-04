@@ -10,7 +10,7 @@ aliases:
 # American Poetry Colonial Period  
   
 ## Summary  
-[[American_Poetry_MOC||American Poetry]] Started with Puritans. Puritan ideas continued to influence it for long after independence till [[Emerson]].
+[[American_Poetry_MOC|American Poetry]] Started with [[Puritanism|Puritans]]. Puritan ideas continued to influence it for long after independence till [[Emerson]].
 
 ## Notes  
 *Calvinistic principles*:

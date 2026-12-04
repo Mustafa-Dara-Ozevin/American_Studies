@@ -27,7 +27,7 @@
 | D Y | Y D   | D        | Y        | D                   |
 | Y D | D Y   | Y        | D        | D                   |
 | Y Y | D D   | Y        | Y        | Y                   |
-4. Aristotle was neither a great philosopher nor a great scientist
+4. [[Aristotle]] was neither a great philosopher nor a great scientist
 	1. p Aristotle was a great philosopher
 	2. s Aristotle was a great scientist
 	3. => ~p ^ ~s

@@ -6,7 +6,7 @@ tags:
 
 
 # Historical Background
-Took place in Harlem New York between 1920 - 1930
+Took place in [[Harlem]] [[New York City|New York]] between 1920 - 1930
 > We younger Negfro artist who create now intend our individual black
 
 

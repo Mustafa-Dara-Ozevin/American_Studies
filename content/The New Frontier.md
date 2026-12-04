@@ -10,7 +10,7 @@ aliases:
 # The New Frontier  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+President Kennedy's New Frontier promised ambitious reforms, including ending racial discrimination, providing federal aid to farmers and education, offering medical care for the elderly, and halting the recession. However, Kennedy lacked the ability to move [[Congress]], leaving him unable to deliver on much of this agenda.  
 ## Notes  
 - Promised more than [[Kennedy]] Could deliver:
 	- And end to racial discrimination

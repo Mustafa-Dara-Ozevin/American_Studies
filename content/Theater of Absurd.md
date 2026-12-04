@@ -6,5 +6,5 @@ tags:
 ---
 
 
-Influenced by philosophers like [[Sartre]] and [[Camus]]
+Influenced by philosophers like [[Jean-Paul Sartre|Sartre]] and [[Albert Camus|Camus]]
 

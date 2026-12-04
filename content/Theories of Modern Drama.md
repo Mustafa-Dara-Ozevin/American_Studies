@@ -8,9 +8,9 @@ tags:
 
 	
 
-# Naturalism 
+# [[Naturalism]] 
 
-## Emile Zola 
+## [[Émile Zola|Emile Zola]] 
 ![[Pasted image 20260218130933.png]]
 - Zola believed that truth-to-life was the sole criterion of the applicable to modern drama
 - in his "La Naturalisme au Theatre" he built a picture of what modern drama shold be:
@@ -25,11 +25,11 @@ tags:
 - his scenes becomes increasingly life-like 
 - the were somehow too complete and failed to engage the creativity of the audiences
 
-# Konstantin Stanislavki
+# [[Konstantin Stanislavski|Konstantin Stanislavki]]
 ![[Pasted image 20260218131013.png]]
 - Defined and establised the role of modern director 
 - Aimed to liberate the actor 
-- developed a theory of "**Interior realism**".
+- developed a theory of "**Interior [[Realism|realism]]**".
 - He believed actors should live their roles thus invented **Method Acting** 
 
 # Symbolism
@@ -46,7 +46,7 @@ tags:
 	- stage as a non-representional space from Idealism
 	- Actor training and ensemble work from Naturalizm
 
-## Vsevolod Meyerhold 
+## [[Vsevolod Meyerhold]] 
 
 - Argued that the french term *cabotinage(ham-acting)* should not be seen as an insult. Esence of the theather is the performance of the actor 
 - Contrast of opposites are deliberately sought 
@@ -59,13 +59,13 @@ tags:
 	- *Every movement is a hieroglyph of its own peculiar meaning*
 ![[Pasted image 20260218131114.png]]
 - Politicalization of Theatre 
-- Power of the Carefully constructed ritual or dramatic performance on the Masses. Warned against the fascist rituals under Hitler and Mussolini
+- Power of the Carefully constructed ritual or dramatic performance on the Masses. Warned against the fascist rituals under [[Adolf Hitler|Hitler]] and [[Benito Mussolini|Mussolini]]
 - Draw from the devices of popular entartaintment 
 - *Commedia Dell''arte* means "Comedy of Art". It was later translated into italian Comedy
 	- Performed in a comedic style 
 	- Improv
 
-# Expressionism To Piscator 
+# [[Expressionism]] To [[Erwin Piscator|Piscator]] 
 ![[Pasted image 20260218132713.png]]
 One of the most significant movements in the modern Drama was *German Expressionism*
 	* **Ich-dramaturgie** person can only know one life, it's own life. 
@@ -76,16 +76,16 @@ Drama of the subjective Consciousness in its struggle with itself and with the f
 
 ![[Pasted image 20260218133554.png]]
 
-Was member of the **Dada movement**. Hi aim was the develop a class consciousness through theatre.
+Was member of the **[[Dada]] movement**. Hi aim was the develop a class consciousness through theatre.
 Extensively used modern technology like film and slide Projection
 
 
-## Bertolt Bretch 
+## [[Bertolt Brecht|Bertolt Bretch]] 
 
 Believed there needs to be a new theatre to handle new political realilites 
 Believed one must imcomprate multiple theories to his play.
 	"A man with one theory is lost, He need several of them, four, lots."
-The term most used by bretch for his theories was "Epic theatre"
+The term most used by bretch for his theories was "[[Epic Theater|Epic theatre]]"
 - **Historisierung** examining a given social system from the standpoint of a scoial system from another period 
 - Rejected the [[Aristotle]]'s distinction between epic and tragic poetry, stressing the importance of narrative in his conception of drama as episodic narrative
 
@@ -109,7 +109,7 @@ Drama vs Epic
 |                                                                                                                  |                                                                                                      |
 
 
-## Antonin Artaud
+## [[Antonin Artaud]]
 ![[Pasted image 20260218135736.png]]
 - does not fit into any school easily. his theory consist of manifestos for the two short-lived theatrical ventures and in numeruos essays and lectures. 
 - Protest against the idea of culture as set apart as a binary conflict
@@ -121,10 +121,10 @@ Drama vs Epic
 
 # Existiantalism 
 
-## Arthur Adamov
+## [[Arthur Adamov]]
 
 ![[Pasted image 20260218140635.png]]
-post world war 2 era absurdist theatre. Aimed to make viewer question their existence. 
+post [[World War 2|world war 2]] era [[Theater of Absurd|absurdist theatre]]. Aimed to make viewer question their existence. 
 - "Theatre as I understand it, is linked and utterly linked to performance"
 - Metaphysical realities must manifest in physical, literal form 
 - reduced language value

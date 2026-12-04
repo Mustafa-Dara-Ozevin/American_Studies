@@ -16,14 +16,14 @@ Canlının en temel özelliklerinden üreme bilgisayar ortamında simule edilebi
 Mars'ı kolonileştirmek için robot göndermek = amaç
 
 
-John Conway = hayat oyununun ilk çıkışı
+[[John Conway]] = hayat oyununun ilk çıkışı
 
 
 ### Yaşam entropinin bir sonucu mudur?
 
 Mekanik x Teleolojik
 
-ibn-i sina Teleolojik => birincil neden Tanrı ikincil neden => Evrenin kendi işleyişi
+[[İbn-i Sina|ibn-i sina]] Teleolojik => birincil neden Tanrı ikincil neden => Evrenin kendi işleyişi
 
 Deizm => sanatçı tanrı => ile kötülük problemi ve evrenin olduğu gibi olmasını açıklamak daha kolay
 

@@ -14,11 +14,11 @@ Conservatial politics
 
 Born in Idaho, thought America was too small for his ambitions, moved to London
 
-Leading figure of imagism 
+Leading figure of [[Imagism|imagism]] 
 
 
 
-Become a mentor to **Lost Generation**
+Become a mentor to **[[Lost Generation]]**
 
 ### [[Modernism]] 
 
@@ -59,5 +59,5 @@ that which presents an intellectual and emotinal complex in a instant of time
 
 ## Scandal at Radio Home
 
-- Believed Mussolini was savior of the word
+- Believed [[Benito Mussolini|Mussolini]] was savior of the word
 - Arrested by U.S. Forces in 1945

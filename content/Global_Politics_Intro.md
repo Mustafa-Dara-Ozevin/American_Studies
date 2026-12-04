@@ -10,7 +10,7 @@ aliases:
 # Global_Politics_Intro  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Unlike hierarchical domestic politics, global politics is *sui generis* and operates in an anarchic "[[State of Nature|state of nature]]" where sovereign states have no higher authority above them. Because international politics is a [[self-help system]], war functions as a legal and moral instrument that states may use to defend their rights.  
 ## Notes  
 
 1. Domestic politics are Hierarchial, GLobal politics isn't

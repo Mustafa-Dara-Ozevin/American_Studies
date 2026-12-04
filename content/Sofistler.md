@@ -11,9 +11,9 @@ aliases:
 # Sofistler  
   
 ## Summary  
-[[Sokrates Dönemi Şartlar]]'da ortaya çıkmış demokrasi dönemine katkıları olmuştur. Hakikatin göreceli olduğunu savunmuşlardır. Yükselen tüccar sınıfına dersler vermiştik özellikle *retorik* alanına önem vermişlerdir. Atinaya yolu düşmüş Gezgin Öğretmenlerdir.
+[[Sokrates Dönemi Şartlar]]'da ortaya çıkmış demokrasi dönemine katkıları olmuştur. Hakikatin göreceli olduğunu savunmuşlardır. Yükselen tüccar sınıfına dersler vermiştik özellikle *retorik* alanına önem vermişlerdir. [[Atina]]ya yolu düşmüş Gezgin Öğretmenlerdir.
 
-Heredot 7 bilgeden sofist diye bahsediyor
+[[Herodotos|Heredot]] 7 bilgeden sofist diye bahsediyor
 
 Zincire vurulmuş Prometheus'ta tanrılar Prometheus'u aşağılamak için sofist derler
 

@@ -12,10 +12,10 @@ Dini inancın bilgiyi gerektirmediği, inanç meselasi olduğunu savunur. İnanc
 | ----------- | --------------- | -------------- |
 | İnanç       | Sonsuz mutluluk | Sınırlı kaybı  |
 | İnaçsızlık  | Sonsuz azap     | Sınırlı kazanç |
-Evrenin varlığına olasılıksal olarak yaklaşması döneme göre moderndir. Pascal'ın Tanrının var olma ihtimalı çok düşük olsa bile sonsuz kzanç için yapılmaya değer olacağını iddia eder. 
+Evrenin varlığına olasılıksal olarak yaklaşması döneme göre moderndir. [[Blaise Pascal|Pascal]]'ın Tanrının var olma ihtimalı çok düşük olsa bile sonsuz kzanç için yapılmaya değer olacağını iddia eder. 
 
 ## İbrahim'in kurbanı
 
 - Tanrı kurduğu ahlak yasalarını kaldırabilir mi?
-- Kietkegard'a göre Tanrı'ya iman etmemiz için bizim aklımıza ve ahlakımıza uygun olması gerekmez
+- [[Søren Kierkegaard|Kietkegard]]'a göre Tanrı'ya iman etmemiz için bizim aklımıza ve ahlakımıza uygun olması gerekmez
 

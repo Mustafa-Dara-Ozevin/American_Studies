@@ -20,4 +20,3 @@ A state of aimless scrolling often caused by a stream of negative news pushed by
 
 ### **Related:**    
 - [[Social Media]]
-- [[Soc]]

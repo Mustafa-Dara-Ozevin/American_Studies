@@ -12,7 +12,7 @@ Wordsworth initially didn't want to write a preface and thought it to be a fooli
 
 He believed writing a preface like this would but too many restrictions on the author and could highlight some parts and understate some parts when they are equally valuable.
 
-Preface of the Lyrical Ballads was written by Wordsworth to justify and define their new style writing: **"Romanticism"**. In this movement *intuition* not the *reason* was hailed as the champion. 
+Preface of the Lyrical Ballads was written by Wordsworth to justify and define their new style writing: **"[[Romanticism]]"**. In this movement *intuition* not the *reason* was hailed as the champion. 
 
 Features of Romantic poetry:
 - **Freed from** any metric **restriction**

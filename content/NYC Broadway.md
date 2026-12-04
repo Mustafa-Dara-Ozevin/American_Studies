@@ -10,7 +10,7 @@ aliases:
 # NYC Broadway  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Broadway originated as a Native American trail called Wickquasgeck before becoming one of the two main streets formed under the [[Dutch West India Company|Dutch West Indian Company]]. Its theatrical history began with the opening of its first theater in 1735.  
 ## Notes  
 
 - Began as a Native American trail called Wickquasgeck

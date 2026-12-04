@@ -12,7 +12,7 @@ aliases:
 ## Summary  
 [[Geçerlilik]] tüm değerlerinde doğru olan önermedir.  
 *Geçersizlik*: En az 1 Yanlış
-*Totoloji*: Kendine eşitlik, geçerlilik
+*[[Totoloji]]*: Kendine eşitlik, geçerlilik
 *Çelişki*: Tüm Değerler Yanlış 
 ## Notes  
 1. (p^q) -> p

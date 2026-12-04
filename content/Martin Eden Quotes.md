@@ -10,7 +10,7 @@ aliases:
 
 # Martin Eden Quotes
 
-Extracted from *Martin Eden* (Jack London) on Kobo eReader (29 highlights).
+Extracted from *Martin Eden* ([[Jack London]]) on Kobo eReader (29 highlights).
 
 1. > mattered not whether the woman he loved reasoned correctly or incorrectly. Love was above reason. If it just happened that she did not fully appreciate his necessity for a career, that did not make her a bit less lovable. She was all lovable, and what she thought had nothing to do with her lovableness.
    *(2026-10-14)*

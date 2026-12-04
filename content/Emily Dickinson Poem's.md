@@ -12,7 +12,7 @@ aliases:
 # Emily Dickinson Poem's  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This note analyzes key themes in Emily Dickinson's poems, including chosen isolation and the individual versus society in Poem 303, and institutionalized religion versus individual belief in Poem 324. It also touches on sanity versus insanity in Poem 435 and gothic elements of inner fear and the doppelgänger in Poem 670.  
 ## Notes  
 
 ### 303

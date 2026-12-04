@@ -2,3 +2,5 @@
 2. [[American Poetry Colonial Period]]
 3. [[18th century female voice]]
 4. [[19th century American Romantic]]
+5. [[Ralph waldo Emerson]]
+6. [[Walt Whitman]]

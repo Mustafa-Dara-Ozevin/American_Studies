@@ -14,7 +14,7 @@ important words:
 - Knot-maker
 - Cut tongue
 
-- [ ]  Typical American
+- [ ]  [[Typical American]]
 
 ## Notes  
     

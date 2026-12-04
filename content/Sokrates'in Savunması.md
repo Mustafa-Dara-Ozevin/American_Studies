@@ -14,7 +14,7 @@ aliases:
 - İlk önce Retoriği reddeder
 - Sonra Şairleri eleştirir 
 - Buradan [[Anaksogaros]] gibi Doğa filozoflarını eleştirir. Onların mekanik nedenlerini anlattığını ama [[θελος]]'u ıskaladığını söyler.
-- Bu da [[Aristotle]]s'in tüm evrene yayacağı Teleoloji yani erekbilim'in insan özelinde temelini atıyor. 
+- Bu da [[Aristotle]]s'in tüm evrene yayacağı [[Teleoloji]] yani erekbilim'in insan özelinde temelini atıyor. 
 - Birinin Delfi kahinine gidip en bilge insanı sorup [[Sokrates]] cevabını aldığı hikayeyi anlatır
 - Sokrates bu cevaba inanmaz ve bunun yanlış olduğu kanıtlamak için kendinden daha bilge insanları bulup sınamaya başlar.
 	- İlk Sosyal alanlarda bilge olanlara gider

@@ -10,13 +10,13 @@ aliases:
 # Harlem Renaissance in Art  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+The Harlem Renaissance in Art used visual expression as a voice for change, enabling African Americans to tell their own stories. Key figures included [[Aaron Douglas]], who blended African traditions with modernist techniques; [[Archibald Motley]], who celebrated the energy of modern Black culture; and [[Augusta Savage]], who challenged discrimination and created *The Harp*.  
 ## Notes  
 
 ### The Great Migration
 
 
-### The New Negro
+### [[The New Negro]]
 
 
 ### Art as a Voice for Change

@@ -75,4 +75,4 @@ P -> q , q ∴ ~p
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Sembolik_mantık_MOC]]

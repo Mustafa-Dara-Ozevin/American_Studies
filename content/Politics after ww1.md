@@ -5,22 +5,22 @@ tags:
 ---
 
 
-Wilson wanted to play greater role of internatioal affairs so ge wanted to establisg the leage of nations 
+[[Woodrow Wilson|Wilson]] wanted to play greater role of internatioal affairs so ge wanted to establisg the [[League of Nations|leage of nations]] 
 
 "The United states is in fpr a cpnteverst betweeb isplationists and Expansionists, Traditionalists and Progresvvies a"
 
-Harding won the next election on "return to normalcy" maintaining neutraltity
+[[Warren G. Harding|Harding]] won the next election on "return to normalcy" maintaining neutraltity
 
 
-Red scare: Fear of commuism expanding
-- Palmer raids
-- Saco and Vanzetti
+[[Red Scare|Red scare]]: Fear of commuism expanding
+- [[Palmer Raids|Palmer raids]]
+- [[Sacco and Vanzetti|Saco and Vanzetti]]
 
 
 dishonest advisors called "Ohia Gang"
 
 
-Calvon Coolidge 
+[[Calvin Coolidge|Calvon Coolidge]] 
 nicknamed "Silent cal"
 peak isolationism and racism
 

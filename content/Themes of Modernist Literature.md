@@ -12,7 +12,7 @@ aliases:
 # Themes of Modernist Literature  
   
 ## Summary  
-Key themes include fragmentation, disillusionment, the use of stream of consciousness, and a consistent questioning of traditional authority.  
+Key themes include fragmentation, disillusionment, the use of [[Stream of Consciousness|stream of consciousness]], and a consistent questioning of traditional authority.  
 ## Notes  
     
 ---  

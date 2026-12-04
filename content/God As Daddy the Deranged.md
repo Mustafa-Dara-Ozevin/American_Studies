@@ -22,7 +22,7 @@ AI takeover of military supercomputer named AM after the WWIII, merging differen
 
 # Themes
 - Misuse of technology
-- War, especially cold war
+- War, especially [[Cold War|cold war]]
 	- AM is a war machine given consciousness: "It has been planned as creator of war"
 - religious symbolism
 	- Chanty cult like tone coupled with biblical references

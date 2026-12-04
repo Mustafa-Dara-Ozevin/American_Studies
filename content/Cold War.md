@@ -9,7 +9,7 @@ tags:
 
 Us Economic and Strategic needs
 - Overseas bases
-- Truman's attitide(Toughness)
+- [[Harry S. Truman|Truman]]'s attitide(Toughness)
 
 ## Cold war in Asia
 
@@ -25,27 +25,27 @@ Decolonization:
 	- Indochina
 
 Reconstruction Japan:
-- US monopolized the Japanese reconstruction
+- [[United States|US]] monopolized the Japanese reconstruction
 	- Wrote constitution
 	- Revitalized economy
 	- destroyed the weapons
 - [[Korean War]]: Korea divided 
 - Pacific islands to the US
-- Half of Sakhalin to the Soviet Union
+- Half of Sakhalin to the [[Soviet Union]]
 - Soviets wouldn't recognize it 
 - US & Japan now friends
 
 
-### Chinese Civil War
+### [[Chinese Civil War]]
 
-American Ally Jiang Jieshi vs Mao
+American Ally [[Chiang Kai-shek|Jiang Jieshi]] vs [[Mao Zedong|Mao]]
 Nonrecognition of the People's Republic of China 
 
 
 
 ## Unrelenting Cold War
 
-*John Foster Duller*: Secretary of State under Dwight D. Eisenhower. He spoke of a **holy war** against **atheistic communism** and rejected the policy of containment 
+*[[John Foster Dulles|John Foster Duller]]*: Secretary of State under [[Eisenhower|Dwight D. Eisenhower]]. He spoke of a **holy war** against **atheistic communism** and rejected the policy of containment 
 
 ### Massive retaliation
 - Eisenhower and John Foster Dull largely sustained Truman's cold War policies
@@ -54,27 +54,27 @@ Nonrecognition of the People's Republic of China
 - Eisenhower **"Domino Theory"** Small weak states would fall into communism in successive fashion like dominoes if not propped up by US
 
 
-### CIA as foreign policy instrument
+### [[CIA]] as foreign policy instrument
 - Eisenhower increasingly utilized the CIA as an instrument for foreign policy 
 - The US intelligence community followed the principle of **Plausible Determination**
 
 ## Nuclear buildup 
 - Soviet Union tested first H-bomb in 1953
-- Sputnik: Soviet satellite that was worlds first successful launch in space. Challenged the myth of unquestioned American technological superiority 
-- NASA was created in 1958
+- [[Sputnik]]: Soviet satellite that was worlds first successful launch in space. Challenged the myth of unquestioned American technological superiority 
+- [[NASA]] was created in 1958
 
 # Rebellion in Hungary 
-In February 1956, Khrushchev called for peaceful coexistence between capitalist and communist, denounced Stalin, and suggested would tolerate different brands of Communism
-After a new Hungarian government in 1956 withdrew from the Warsaw pact soviet troops and tanks crushed the rebellion 
+In February 1956, [[Nikita Khrushchev|Khrushchev]] called for peaceful coexistence between capitalist and communist, denounced [[Stalin]], and suggested would tolerate different brands of Communism
+After a new Hungarian government in 1956 withdrew from the [[Warsaw Pact|Warsaw pact]] soviet troops and tanks crushed the rebellion 
 
 
-### U-2 incident
+### [[U-2 Incident|U-2 incident]]
 
 In 1960 a U-2 spy plane plane carrying high-powered cameras crashed 1200 miles inside the Soviet Union 
 Soviet claimed responsibility for shooting down the plane
 
 ### Formosa(Taiwan) Resolution
-In early 1955 Congress passed the Formosa Resolution authorizing the president t deploy troops to defend Formosa and adjoining islands. in so doing, Congress formally president what it informally gave up in the 1950 Korea decision: The constitutional power to declare war
+In early 1955 [[Congress]] passed the Formosa Resolution authorizing the president t deploy troops to defend Formosa and adjoining islands. in so doing, Congress formally president what it informally gave up in the 1950 Korea decision: The constitutional power to declare war
 Protection against PRC
 
 
@@ -103,9 +103,9 @@ Protection against PRC
 - CIA airlifted arms into Guatemel, air dropiing them into United Fruit's facilities 
 - New Pro-american regime returned United Fruits land but lead the country to civil wars that will last decades 
 
-## The Cuban revolution and Fidel Castro 
+## The Cuban revolution and [[Fidel Castro]] 
 
-Batista - The leader of Cuba from 1940 to 1944 and from 1952 and 1959
+[[Batista]] - The leader of Cuba from 1940 to 1944 and from 1952 and 1959
 
 Fidel Castro takes over in 1959
 
@@ -116,7 +116,7 @@ Castro was determined to break the economic power of of American Businesses in C
 
 ## Arab-Israeli conflict 
 
-- Post WW2 conccern with the particular region
+- Post [[World War 2|WW2]] conccern with the particular region
 - 1947 the UN decided tp divite the land into Arab and Jewish states
 - 1948 announcement of the state of Isaek
 - REcognition by the US

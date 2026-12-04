@@ -12,7 +12,7 @@ aliases:
 # F.D Roosevelt  
   
 ## Summary  
-Franklin D. Roosevelt (FDR) was the 32nd President of the United States, serving from 1933 until his death in 1945. He led the country through the Great Depression with his New Deal programs and directed the nation's efforts during World War II.  
+Franklin D. Roosevelt (FDR) was the 32nd President of the [[United States]], serving from 1933 until his death in 1945. He led the country through the [[Great Depression]] with his [[New Deal]] programs and directed the nation's efforts during [[World War 2|World War II]].  
 ## Notes  
 * He is the only U.S. president to have been elected to four terms in office.
 * FDR implemented the "Fireside Chats," using radio to communicate directly with the American public and restore confidence.

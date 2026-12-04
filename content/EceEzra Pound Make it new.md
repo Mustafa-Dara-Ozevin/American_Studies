@@ -27,7 +27,7 @@ Pound was also fascinated by how Chinese characters looked
 Cuttiing the dying tree to cure eat
 
 
-* Romanticsm vs reality 
+* [[19th Century Romantic Age|Romanticsm]] vs reality 
 * Dishonest victorian style 
 * Modernist neeeded a language that was as harsh and sharp as the world they lived in 
 

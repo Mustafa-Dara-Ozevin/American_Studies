@@ -10,7 +10,7 @@ tags:
 - Had an opium addiction.
 - **Exhibitionist**.  
 - Had hallucinations starting from his early life
-- Famous for 2 poem collections: Songs of innocence, Songs of Experience
+- Famous for 2 poem collections: [[Songs of Innocence|Songs of innocence]], [[Songs of Experience]]
 
 
 
@@ -29,7 +29,7 @@ Main idea is **transformation**
 
 Criticism of State/Patriarchy
 
-*historical interpretation*: War of Roses. Establishment of Tudor Family
+*historical interpretation*: [[Wars of the Roses|War of Roses]]. Establishment of [[House of Tudor|Tudor Family]]
 
 
 
@@ -42,7 +42,7 @@ Criticism of State/Patriarchy
 > and eternity in an hour
 
 Citizens harmed by the government
-Lamb misus'd = Jesus Christ 
+Lamb misus'd = [[Jesus Christ]] 
 Human capacity of Evil
 Power of Anarchy 
 

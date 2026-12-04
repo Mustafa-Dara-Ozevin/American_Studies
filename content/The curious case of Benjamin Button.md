@@ -5,7 +5,7 @@ tags:
 ---
 
 
-written by F. Scott Fitzgerald
+written by [[F. Scott Fitzgerald]]
 
 
 Themes: Identity, existentialism, time, alienation
@@ -15,7 +15,7 @@ was published in 1922. story of a man who was born old and aged backwards
 
 
 Historical Background
-was written in Jazz age in which people were questioning the validity of traditional values 
+was written in [[Jazz Age|Jazz age]] in which people were questioning the validity of traditional values 
 
 main points:
 - Identity crisis

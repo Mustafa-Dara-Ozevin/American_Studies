@@ -1,16 +1,16 @@
 
 
-Located between Virginia and Maryland
+Located between [[Virginia]] and [[Maryland]]
 Not a state but separate district
 House all 3 branches of American State:
-- White House
-- Supreme Court
-- U.S. Capitol
+- [[White House]]
+- [[Supreme Court]]
+- [[U.S. Capitol]]
 
 
-- 1790: Residence Act
+- 1790: [[Residence Act of 1790|Residence Act]]
 - 1791 City Planning
-- 1800: Move from Phlidelphia to Washington
+- 1800: Move from [[Philadelphia|Phlidelphia]] to Washington
 
 
 ### 1814 Burning of Washington

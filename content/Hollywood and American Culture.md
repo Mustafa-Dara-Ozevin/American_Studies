@@ -28,18 +28,18 @@ in 1853 a small adobe hut was all that existed where hollywood stands today.
 next 20 years thriving agriculture community 
 
 
-Politician and Real estate developer Harvey Henry Wilcox moved from kansas to this area, bought 150 acres and attempted ranching but wasn't succesfull 
+Politician and Real estate developer [[Harvey Henry Wilcox]] moved from kansas to this area, bought 150 acres and attempted ranching but wasn't succesfull 
 
 in 1887 he subdivided and sold this land parcel by parcel 
 
 
 ### H. J. Whitney 
 
-By the turn of the century, Hollywood had a post office, markets a hotel and even a street car. in 1902 banker and real estate mogul H. J. Whitley also known as the ==="father of the Hollywood"=== stepped in. 
+By the turn of the century, Hollywood had a post office, markets a hotel and even a street car. in 1902 banker and real estate mogul [[H. J. Whitley]] also known as the ==="father of the Hollywood"=== stepped in. 
 
 electrification of the region
 
-build the hotel where Oscars are hosted today
+build the hotel where [[Academy Awards|Oscars]] are hosted today
 
 ![[Pasted image 20260406105056.png]]
 
@@ -47,12 +47,12 @@ build the hotel where Oscars are hosted today
 ### Hollywood Fİlm studios 
 
 
-The first film completed in Hollywood was 1908's ==The count of the monte Cristo==, although proudction began in Chicago 
+The first film completed in Hollywood was 1908's ==The count of the monte Cristo==, although proudction began in [[Chicago]] 
 
 The first film made entirely in Hollywood was short film in 1910 titled ==in Old California==
 
 
-1911 Sunset Boulevard first production company
+1911 [[Sunset Boulevard]] first production company
 
 
 
@@ -64,14 +64,14 @@ constructed in 1923 costed 21,000$
 
 ### Golden age of Hollywood
 
-- The Golden Age of Hollywood was a period of great growth. Starts either with first movie with audio "Jazz singer" or from silent movies. Brought international fame to Hollywood. 
-- surpassed the Russian cinema because of the vacuum created by Soviet Revolution 
+- The Golden Age of Hollywood was a period of great growth. Starts either with first movie with audio "[[The Jazz Singer|Jazz singer]]" or from silent movies. Brought international fame to Hollywood. 
+- surpassed the Russian cinema because of the vacuum created by [[The Bolshevik Revolution|Soviet Revolution]] 
 - Dominated by Big Five:
-	- Warner brothers
+	- [[Warner Bros.|Warner brothers]]
 	- RKO
 	- Fox
-	- MGM
-	- Paramount
+	- [[MGM]]
+	- [[Paramount Pictures|Paramount]]
 
 They monopolized the system by buying theaters 
 
@@ -86,15 +86,15 @@ such as:
 - Lou 
 
 
-### Hays Code
+### [[Hays Code]]
 
-in 1948, the Supreme court ruled that movie studios couldn't own Movie theaters that showed only their films. This was the beginning of the end of the Golden Age of Hollywood. big Five forced to sell the theaters and be more selective about the films they produced
+in 1948, the [[Supreme Court|Supreme court]] ruled that movie studios couldn't own Movie theaters that showed only their films. This was the beginning of the end of the Golden Age of Hollywood. big Five forced to sell the theaters and be more selective about the films they produced
 
 Movie studios were also bound by the Hays Code, a voluntary set of rules of censorship in movies. While not a big issue in 50's it tied their hands when their audiences grew more liberal in 60's
 
-### Hollywood 10
+### [[Hollywood 10]]
 
-in 1947 The House unamerican Activities Comittee (HUAC) decided to investigate communism in films. 40 people in the industry were called to testify.
+in 1947 The [[HUAC|House unamerican Activities Comittee (HUAC)]] decided to investigate communism in films. 40 people in the industry were called to testify.
 
 10 directors and screenwriters known as Hollywood 10 chose to protest was eventually jailed.
 
@@ -105,14 +105,14 @@ in 1947 The House unamerican Activities Comittee (HUAC) decided to investigate c
 
 ### Reign of the Blockbusters 
 
-mid 1970's and 1980s. CGI had evolved and helped to launch massive blockbuster action movies such as jaws and star wars and Indiana Jones.
+mid 1970's and 1980s. CGI had evolved and helped to launch massive blockbuster action movies such as [[Jaws|jaws]] and [[Star Wars|star wars]] and [[Indiana Jones]].
 Movie stars larger-than-life
 
 Movie ticket sales declined in 90's but thanks to the surge of VCR video rentals and later DVD and blue-ray Hollywood continue to carry on.
 
 ### Movies Shape Culture
 Just as movies reflect culture, they also shape and solidify a culture's beliefs.
-After the realease of "Flashdance" in 1983 for instance torn T-shirts and Leg warmers become a hallmark fashion items
+After the realease of "[[Flashdance]]" in 1983 for instance torn T-shirts and Leg warmers become a hallmark fashion items
 
 
 ### American Myths and Traditons

@@ -10,17 +10,17 @@ aliases:
 # Chinatown  
   
 ## Summary  
-Located in the Lower manhattan
+Located in the Lower [[Manhattan|manhattan]]
 ## Notes  
 - Doyers Street
 - Murder street where gang wars often took place
-- Chinese American community in New York
+- Chinese American community in [[New York City|New York]]
 - Shaped by Discrimination and racism against Chinese immigrants
 
 ### Immigration
 - 19th century 
 - [[Gold rush]]
-- California
+- [[California]]
 - Anti-Chinese Attitudes
 - Big opportunities in New York
 
@@ -29,7 +29,7 @@ Located in the Lower manhattan
 - [[Chinese Exclusion Act 1882]]
 
 
-- Chinese Consolidated Benevolent Association
+- [[Chinese Consolidated Benevolent Association]]
 - Mutual aid Soceties
 - 
     

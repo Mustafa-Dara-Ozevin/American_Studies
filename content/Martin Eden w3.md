@@ -10,7 +10,7 @@ aliases:
 # Martin Eden w3  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+In Chapters 7–11 of *Martin Eden*, Martin strives to bridge his working-class past and Ruth's bourgeois world, gaining sophistication while idealizing her in a late-Romantic quest for beauty. Drawing on Freud and Herbert Marcuse's aesthetic mediation between the reality and pleasure principles, the note traces his fragmented knowledge, his desire for self-expression, and the cherry-stain moment of disillusionment that turns Ruth into a mortal lover.  
 ## Notes 
 
 ### chapter 7

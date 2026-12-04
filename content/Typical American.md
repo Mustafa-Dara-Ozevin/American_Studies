@@ -18,7 +18,7 @@ There are 2 kinds of [[Acultration]]:
   - ***Grower Dink*** →
     -  Second gen. grews up with American ideas
     - depicts himself as a self made man
-    - Believes in *American Dream*: "Can do anything and everything as long as it makes money"
+    - Believes in *[[American Dream]]*: "Can do anything and everything as long as it makes money"
 - ***Seperation*** →
   - Changing names
   - Conficiousian Teachings 
@@ -50,7 +50,7 @@ There are 2 kinds of [[Acultration]]:
 
 ### Theresa
 
-- Could have been the protogonist but importance Chinese culture gave to raising boys compelled Gish Jen to make Ralph the protogonist 
+- Could have been the protogonist but importance Chinese culture gave to raising boys compelled [[Gish Jen]] to make Ralph the protogonist 
 - Is a prime example of Chinese women defying the the streotypes:
   - Becomes a Doctor
   - Her Marriage falls out last second
@@ -62,7 +62,7 @@ There are 2 kinds of [[Acultration]]:
 
 ### The Deliverance, Continiued 
 
-- Introduction to Ralph's wife, Helen
+- Introduction to Ralph's wife, [[Helen]]
 - Was brought up in a more traditional style.
 - Her biggest goal is to get married 
 - *Consent* vs *Descent* Helen was *given the choice* to marry the person she loves. Meanwhile Theresa is *forced* to mary first suitable person. They are expected to marry Chinese to continue the family legacy.
@@ -78,7 +78,7 @@ There are 2 kinds of [[Acultration]]:
 - Studied harder, walked harder
 - I can't live with the feeling of permanents exile I have to make this place my home
 - Woman's ankle is tied to her husbands to her husbands with red ribbon from birth
-- Was the last to come to America but  adapts fastest. 
+- Was the last to come to [[United States|America]] but  adapts fastest. 
 - Typical American is used in a derogatory way(Selfish, no morals, egoistical) but as the novel goes on they will all turn into typical Americans. 
 - "Husband commands, Woman Obey" Ralph monitoring and trying to change Helen's breathing
 
@@ -100,7 +100,7 @@ There are 2 kinds of [[Acultration]]:
 ### Plans for Theresa
 
 - Searching a Husband for Theresa
-- They suggest Grover. 
+- They suggest [[Grover]]. 
 
 
 

@@ -10,7 +10,7 @@ aliases:
 # Sylvia Plath Imagery and Metaphors  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Sylvia Plath's poetry, such as *Lady Lazarus* and *Sun & Tulips*, uses creative, non-logical nature imagery to reflect an inner world marked by personal trauma and death. Key metaphors include dark water in *Crossing the Water* as a transition from life to death, and the *Mirror* as an inescapable material reality.  
 ## Notes  
 - Lady Lazarus: 
 	- Writes openly about death and personal trauma
@@ -31,4 +31,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Literature_MOC]]

@@ -10,7 +10,7 @@ aliases:
 # [[New England]] Literature  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Shaped by a harsh climate, dense pine forests, and Puritan heritage, New England literature evolved from colonial Puritan writers like Anne Bradstreet, Jonathan Edwards, and Cotton Mather to 18th-century rationalism (Benjamin Franklin) and 19th-century [[Transcendentalism]] (Emerson and Thoreau). It also encompasses social reform authors and Dark Romanticism represented by Herman Melville and Nathaniel Hawthorne.  
 ## Notes  
 - Defined by its harsh climate
 - Long shores
@@ -29,7 +29,7 @@ aliases:
 	- Colonial NE
 	- 18th Century: Rationalism => [[Benjamin Franklin]]
 	- 19th Century: Romanticism, Trancendentalism => [[Ralph waldo Emerson]], [[Henry David Thoreau]]
-- Louisa May Alco, Harriet Beecher Stowe, Henry w. Longfellow other important names
+- [[Louisa May Alcott|Louisa May Alco]], [[Harriet Beecher Stowe]], [[Henry Wadsworth Longfellow|Henry w. Longfellow]] other important names
 - Dark Romanticism:
 	- [[Herman Melville]]
 	- [[Nathaniel Hawthorne]]
@@ -37,4 +37,5 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Regions_MOC]]
+- [[Literature_MOC]]

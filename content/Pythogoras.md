@@ -3,7 +3,8 @@ title: Pythogoras
 tags:
   - philosophy
 aliases:
-  - "[]"
+  - Pythagoras
+  - Pisagor
 ---
 
   ---  

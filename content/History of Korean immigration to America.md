@@ -12,7 +12,7 @@ aliases:
 # History of Korean immigration to America  
   
 ## Summary  
-Brief History story of Korean immigration to United stated 
+Brief History story of Korean immigration to [[United States|United stated]] 
 ## Notes  
 
 

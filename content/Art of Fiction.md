@@ -5,10 +5,10 @@ tags:
   - novel
 ---
 
-inspired by Flaubert like many American Novelists. He especially admired Flaubert for taking fiction seriously and creating his own aesthetic/style.
-Response to Walter Besant's work describing how a novel should be 
+inspired by [[Gustave Flaubert|Flaubert]] like many American Novelists. He especially admired Flaubert for taking fiction seriously and creating his own aesthetic/style.
+Response to [[Walter Besant]]'s work describing how a novel should be 
 
-Turn of the Screw 
+[[The Turn of the Screw|Turn of the Screw]] 
 
 3 Main arguments:
 1. Like the other fine arts, Topics of Fiction is boundless
@@ -44,7 +44,7 @@ Anxiety of adapting to the big changes
 
 What is experience according Henry James?
 
-Simple Heart falls flat but is a good experiment on what can or cannot be done.
+[[A Simple Heart|Simple Heart]] falls flat but is a good experiment on what can or cannot be done.
 
 
 ### Henry James 

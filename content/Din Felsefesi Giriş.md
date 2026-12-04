@@ -28,4 +28,4 @@ tags:
 * Dini bilgi ile bilimsel bilgi arasındaki fark nedir?
 
 
-- **Teleoloji**: Erek-bilim. gayecilik, her şeyin bir amacı vardır. Antik yunanda başlamıştır. Modern dönemde yerini Mekanisizm doğa anlayışına bırakmıştır.
+- **[[Teleoloji]]**: Erek-bilim. gayecilik, her şeyin bir amacı vardır. Antik yunanda başlamıştır. Modern dönemde yerini Mekanisizm doğa anlayışına bırakmıştır.

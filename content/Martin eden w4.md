@@ -14,9 +14,9 @@ aliases:
 ## Notes  
 
 [[Martin Eden|Eden]]'s favourite readings ⇒
-- Swinburne
+- [[Algernon Charles Swinburne|Swinburne]]
 - William Ernest Henley
-- Herbert Spencer(Social darwinism)
+- [[Spencer|Herbert Spencer]](Social darwinism)
 	- Survival of the fittest ⇒ individualism, Opposed Socialism
 - 
 ### Chapter 13 

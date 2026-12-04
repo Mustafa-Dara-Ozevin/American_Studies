@@ -10,7 +10,7 @@ aliases:
 # Minari  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This note outlines key themes and characters in *Minari*, including Jacob, Monica, David, and Grandmother, alongside concepts of home, displacement, hybridity, and immigration versus diaspora. The plant *minari* symbolizes hope as well as cultivating one's own culture while integrating into a new country, contrasted with the idea of "perpetual foreigners."  
 ## Notes  
 * Characters: Jacob, Monica, David, Grandmother, 
 * Home
@@ -23,4 +23,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Asian_American_Lit_MOC]]

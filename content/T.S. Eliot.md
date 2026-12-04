@@ -13,7 +13,7 @@ aliases:
 # T.S. Eliot  
   
 ## Summary  
-American-born British poet, essayist, and playwright; a central figure in Modernist poetry, best known for "The Waste Land" and "The Love Song of J. Alfred Prufrock."
+American-born British poet, essayist, and playwright; a central figure in Modernist poetry, best known for "[[The Waste Land]]" and "The Love Song of J. Alfred Prufrock."
 
 ## Notes  
   
@@ -23,7 +23,7 @@ American-born British poet, essayist, and playwright; a central figure in Modern
 - Wrote about complex emotional disconnection in humans.
 
 ### Historical Context
-- Grew up during WW1.
+- Grew up during [[World War I|WW1]].
 - His youth was marked by the violence and war of the era.
 - Explored themes of man being stripped of their identity.
 

@@ -2,7 +2,7 @@
 title: Devlet
 tags:
 aliases:
-  - "[]"
+  - Platon Devlet
 ---
  ---  
 
@@ -15,7 +15,7 @@ aliases:
 ![[Pasted image 20261201131405.png]]
 
 Gölgeler: Görüntünün görüntüsü 
-Kukla oynatıcalar: Sofistlerin etkisindeki politakacılar 
+Kukla oynatıcalar: [[Sofistler|Sofistlerin]] etkisindeki politakacılar 
 Dışarı çıkan adam: Filozof 
 Adamın dışarı çıkınca sadece gölgelere bakabilmesi: Anlama
 Nesneler: Doğal şeylerin İdeaları

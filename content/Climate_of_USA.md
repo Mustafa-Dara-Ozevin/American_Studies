@@ -24,7 +24,7 @@ Average weateer condition over a long period of time
 - Northeast: major cities 
 - West: Settlers
 
-[[Dust Bowl]] 1930 immigration from oklohama/arkansas to California
+[[Dust Bowl]] 1930 immigration from oklohama/arkansas to [[California]]
 
 
 ### Geograhical Reasons

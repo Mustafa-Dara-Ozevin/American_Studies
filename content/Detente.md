@@ -10,7 +10,7 @@ aliases:
 # Detente  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Détente, derived from the French word for "relaxation," refers to a policy of measured cooperation with the [[Soviet Union]]. Its primary goals were to check Soviet expansion, limit the Soviet arms buildup, and control revolutions in the Third World.  
 ## Notes  
 
 - Measured cooperation with Soviets. Comes from the French word for "relaxation"
@@ -20,4 +20,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_History_MOC]]

@@ -10,7 +10,7 @@ aliases:
 # Tiger warrior chapter 2  
   
 ## Summary  
-Rewrite of [[Fa Mu Lan]] by [[M. Hong Kingston]] critized for some writers for rewriting Chinese Cannon story.  
+Rewrite of [[Fa Mu Lan]] by [[Maxine Hong Kingston|M. Hong Kingston]] critized for some writers for rewriting Chinese Cannon story.  
 ## Notes  
 - Wives + slaves = failure
 - heroines + swordswomen = success
@@ -34,7 +34,7 @@ Rewrite of [[Fa Mu Lan]] by [[M. Hong Kingston]] critized for some writers for r
 - Symbolism of carving revenge:
 	- 1. Mother's oral stories
 	- Warrior's body
-	- [[M. Hong Kingston]] wiriting/voicing
+	- [[Maxine Hong Kingston|M. Hong Kingston]] wiriting/voicing
 - The woman warriors body also becomes a text 
 - Mother => Daughter => warrior => body => Story => writing
 - Traditional gender roles swapped: Instead of girls presented to man, famillies present their sons to [[Fa Mu Lan]]
@@ -51,7 +51,7 @@ Rewrite of [[Fa Mu Lan]] by [[M. Hong Kingston]] critized for some writers for r
 - Female agency
 - Gender expectations
 - Warrior vs Wife/mother
-- China vs America
+- [[China]] vs [[United States|America]]
 - Fantasy as resistance
 - attmepts to mediate her own identity as a chinese-American woman
 

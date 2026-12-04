@@ -17,7 +17,7 @@ A sit-down strike is a form of civil disobedience where workers take possession 
 * Unlike traditional strikes, workers remained inside the factory, which made it difficult for police or hired guards to remove them without damaging the machinery.
 * The Flint Sit-Down Strike led to the recognition of the United Auto Workers (UAW) by General Motors, a major victory for organized labor.
 * The success of this tactic led to a massive wave of sit-down strikes across various industries in the late 1930s.
-* The Supreme Court eventually ruled sit-down strikes illegal in 1939, as they violated property rights.
+* The [[Supreme Court]] eventually ruled sit-down strikes illegal in 1939, as they violated property rights.
     
 ---  
 

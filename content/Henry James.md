@@ -12,7 +12,7 @@ aliases:
 # Henry James  
   
 ## Summary  
-American novelist and critic, author of "The Art of Fiction", known for his realism and deep psychological portrayal of characters.  
+American novelist and critic, author of "The Art of Fiction", known for his [[Realism|realism]] and deep psychological portrayal of characters.  
 ## Notes  
     
 ---  

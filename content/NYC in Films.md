@@ -10,7 +10,7 @@ aliases:
 # NYC in Films  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This note outlines how [[New York City]] is portrayed in films as a force that shapes, helps, or destroys people, ranging from romanticized style and charm (as in *[[Breakfast at Tiffany's]]*) to youth and ambition. It also traces themes of [[Manhattan]]'s pace, outer-borough perspectives, urban alienation, and isolation and decay.  
 ## Notes  
 - Shapes people, helps or destroys them 
 
@@ -36,4 +36,5 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Regions_MOC]]
+- [[Culture_MOC]]

@@ -15,13 +15,13 @@ Blues secular folk music created by African Americans in the early 20th century,
 
 ### 1920's Jazz
 
-Pianist Jelly Roll Morton described New Orleans as the "cradle of Jazz". The early development of the genre in the New Orleans was the continuation of community life in New Orleans.
+Pianist [[Jelly Roll Morton]] described [[New Orleans]] as the "cradle of Jazz". The early development of the genre in the New Orleans was the continuation of community life in New Orleans.
 - Rich cultural heritage rooted in the African American experience. Since its inception in the early 20th century, Jazz has contributed to and been a reflection of American Culture. İt is widely considered to be the only truly original American art form.
-- Occasionally Jazz compositions speak directly to political and social issues of the day such as "strange fruit" by Billie Holiday, "We Insist"
+- Occasionally Jazz compositions speak directly to political and social issues of the day such as "strange fruit" by [[Billie Holiday]], "We Insist"
 - Pioneering Jazz cats:
-	- Louis Armstrong: Trumpeter, bandleader, singer, soloist, film star and comedian
-	- Duke Ellington
-	- Miles Davis
+	- [[Louis Armstrong]]: Trumpeter, bandleader, singer, soloist, film star and comedian
+	- [[Duke Ellington]]
+	- [[Miles Davis]]
 
 ### 1920's Country Music
 
@@ -29,7 +29,7 @@ Country music is America's oldest musical genre and is arguably its most diverse
 
 
 - Southern Outlaw Music:
-	- During the 1950's and 1960's country music experienced experienced the commercial and artistic success known as the Nashville sound. However it wasn't working for many country musicians which resulted in southern Outlaw most famously represented with **Johnny Cash**. had more protest and unorthodox lyrics and different instruments 
+	- During the 1950's and 1960's country music experienced experienced the commercial and artistic success known as the Nashville sound. However it wasn't working for many country musicians which resulted in southern Outlaw most famously represented with **[[Johnny Cash]]**. had more protest and unorthodox lyrics and different instruments 
 
 ### 1940's 1950's - Rock'n'Roll
 in the 1940's, Afro-american expressions of gospel, and blues had a baby and called it a rock and roll. That in turn gave birth to a happy, bouncing infant called rock. which grew up to have multiple offspring by different partners as psychedelic, punk, metal.
@@ -39,11 +39,11 @@ in the 1940's, Afro-american expressions of gospel, and blues had a baby and cal
 
 ### Soul
 
-A genre born of the Afro-american experience, soul music sprang from the blues clubs, churches and street corners of the US. where R&B, gospel and doowop rang out in Chorus When those three styles collided Blues was founded. **Ray Charles**, **Anne Franklin**
+A genre born of the Afro-american experience, soul music sprang from the blues clubs, churches and street corners of the US. where R&B, gospel and doowop rang out in Chorus When those three styles collided Blues was founded. **[[Ray Charles]]**, **[[Aretha Franklin|Anne Franklin]]**
 
 ### 1970's
 
-Hip hop is more than music; it's a cultural movement that incorporates different elements of art. Bronx culture.
+Hip hop is more than music; it's a cultural movement that incorporates different elements of art. [[Bronx]] culture.
 - Top selling genre by 1990's
 - East vs West divide
 - integral part of popular and electronic music now
@@ -51,7 +51,7 @@ Hip hop is more than music; it's a cultural movement that incorporates different
 
 ### 1980's
 
-- In the 1980's music was dramatically changed by the introduction of MTV(music television). This meant music videos became more and more of a necessity in order for artists to gain popularity and sell records. A greater importance was placed on the on appearance of the musicians and gimmicks. Micheal Jackson dominated the 90's with his pure talent and dancing. 
+- In the 1980's music was dramatically changed by the introduction of [[MTV]](music television). This meant music videos became more and more of a necessity in order for artists to gain popularity and sell records. A greater importance was placed on the on appearance of the musicians and gimmicks. [[Michael Jackson|Micheal Jackson]] dominated the 90's with his pure talent and dancing. 
 
 ### 1990's
 

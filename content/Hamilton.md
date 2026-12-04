@@ -6,7 +6,7 @@ tags:
 
 
 
-Lin Manyel Meranda 
+[[Lin-Manuel Miranda|Lin Manyel Meranda]] 
 
 
 songs gut

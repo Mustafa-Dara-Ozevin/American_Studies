@@ -11,7 +11,7 @@ aliases:
 # Emily Dickinson  
   
 ## Summary
-A poet from Boston, Massachusetts. Had a very isolated life, never married. Came from a wealthy family. Contemporary of [[Walt Whitman]]
+A poet from [[Boston]], [[Massachusetts]]. Had a very isolated life, never married. Came from a wealthy family. Contemporary of [[Walt Whitman]]
 ## Notes  
 - [[Emily Dickinson]] lived a isolated live while [[Walt Whitman]] had an urban, social life
 - Famous for her botanic knowledge 

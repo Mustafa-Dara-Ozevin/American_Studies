@@ -10,7 +10,7 @@ aliases:
 # Martin Eden w2  
   
 ## Summary  
-Bildungsroman by [[Jack London]]. 
+[[Bildungsroman]] by [[Jack London]]. 
 ## Notes  
 - Beggining chapters => Martin Eden's Dilemma:
 	- Social Class conflict
@@ -20,7 +20,7 @@ Bildungsroman by [[Jack London]].
 - Bildungsroman => a special protagonist
 - Oil Painting scene: His first encounter with oil painting. [[Impressionist]]. He is very impressed from far but beauty fades up close. He calls it a **"ick picture"**. Foreshadowing of [[Ruth]]'s beauty fading when trhe gets close to her
 - Bildungsroman => Often painful charater development. "Coming of age"
-- Künstlerroman => Emergence of artist
+- [[Künstlerroman]] => Emergence of artist
 - Percieving thorugh ==likenes and difference==
 - Ruth isn't like any woman he has seen. Her uniqness stimulates his mind and ==he thinks he found beauty==
 - Pale skin is used to describe [[Ruth]] instead of fair.
@@ -39,7 +39,7 @@ Bildungsroman by [[Jack London]].
 * Ruth wants to mold him into respectable individual that is respected by her society
 * Ruth wants him to take [[Mr. Butler]] as role model
 * [[Martin Eden | Eden]] Thinks [[Mr. Butler]]'s younghood which was spent on savings was intolerable and wasted
-* [[Mr. Butler]] => represents the basic American values and american Dream
+* [[Mr. Butler]] => represents the basic American values and [[American Dream|american Dream]]
 * [[Martin Eden | Eden]] briefly considers being a ship Captain but quickly dismiss it since it would mean he would be away from [[Ruth]] for months and still be an employee
 * His insistance of indepence will hurt him
 * Away at the ship he could only train on Captain's library, which had complete works of [[Shakespeare]]

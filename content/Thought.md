@@ -34,4 +34,4 @@ Don't eliminate contradictions Use them to create character.
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Creative_Fiction_MOC]]

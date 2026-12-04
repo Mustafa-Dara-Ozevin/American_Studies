@@ -3,7 +3,7 @@ title: Platon
 tags:
   - philosophy
 aliases:
-  - "[]"
+  - Plato
 ---
 
   ---  
@@ -22,7 +22,7 @@ aliases:
 - [[Parmenides Diyaloğu]]
 -  [[Şölen Diyaloğu]]
 ## Notes  
-- Bilgi sorumluluk getirir. Siyaset ile de uğraşmak ister ama Atina'daki çağın şartları buna izin vermez.
+- Bilgi sorumluluk getirir. Siyaset ile de uğraşmak ister ama [[Atina]]'daki çağın şartları buna izin vermez.
 	- 400'ler tiranlığı
 	- demokrasi
 	- 30'lar tiranlığı
@@ -47,9 +47,9 @@ aliases:
 - Ontoloji(dualizm) => Epistomoloji => Siyasal Ahlak felsefesi
 - [[Parmenides Diyaloğu]] bunun iyi bir örneğidir. Sokrates Parmenides karşısında zor duruma düşer
 - Bunun arkasından:
-	- Theaitetos
-	- Sofist
-	- Devlet Adamı
+	- [[Theaitetos]]
+	- [[Sofist]]
+	- [[Devlet Adamı]]
 - ile yeni bir bilgi ve ahlak felsefesi ortaya koyar. [[Parmenides Diyaloğu]] öncesi ve sonrası olarak iki [[Platon]] düşünülebilir
 - Platon sistem kuran bir filozof olmasına rağmen sistematik yazan bir filozof değil. Diyalogların kesin ve net ana konuları olmak yerine eklektik bir biçimde ilerler. 
 
@@ -62,7 +62,7 @@ aliases:
 5. Bir şeyin bir yüklemi alabilmesinin tek nedeni o ideadan pay almasıdır.
 6. Empirizm x Rasyolanaizm tartışmasında [[Platon]] radikal rasyolanizm tarafındadır. 
 7. Maddi olana karşı şüphe
-8. Haz karşıtlığı => Sofistlerin benciliğe var bireyselciliğine tepki olarak ya da kendi sistemiminin doğal sonucu olarak alınabilir
+8. Haz karşıtlığı => [[Sofistler|Sofistlerin]] benciliğe var bireyselciliğine tepki olarak ya da kendi sistemiminin doğal sonucu olarak alınabilir
 9. [[Sokrates]]'in [[Ahlaki Entelektüalizm]]'imi devam ettirir ve kendi mutlulukçuluk teorisini oluşturur.
 10. Siyasal İdealizm => Filozof kral. Belli ideallere göre belirlenmeşi
 11. Eskatoloji[^3] üzerine odaklanır. Soterioloji[^4]

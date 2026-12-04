@@ -13,7 +13,7 @@ aliases:
 # Transcendentalism  
  
 ## Summary  
-Philosophical and social movement that developed in New England around 1836 in reaction to rationalism.  
+Philosophical and social movement that developed in [[New England]] around 1836 in reaction to rationalism.  
 ## Notes  
     
 ---  

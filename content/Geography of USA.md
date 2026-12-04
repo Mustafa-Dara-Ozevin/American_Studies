@@ -39,20 +39,20 @@ Major regions:
 - Atlantic coast
 - Applacahian highlands
 - inetrior lowlands
-- Great plains
-- Rocky mountains
+- [[Great Plains|Great plains]]
+- [[Rocky Mountains|Rocky mountains]]
 - Pacific cost
 
 Mountatin system = limited movement, made transportation and settlement more diffucult
 Rivers and Lakes: Transport corridors
 Plains: Vast empty spaces
 
-- Southwest: Arid or semi arid (Colorado river provides access to water in a arid region) Breaking Bad - New Maxico
+- Southwest: Arid or semi arid ([[Colorado River|Colorado river]] provides access to water in a arid region) [[Breaking Bad]] - [[New Mexico|New Maxico]]
 
 Geography affected early european trade.
 Atlantic coast provided acess to maritime routes but appalachian mountain acted as a barries preventing expansion to inner regions
 
-Oregon/California/santa Fe trails connected western settlement to USA after [[Lousiona Purchase 1803]]
+Oregon/[[California]]/santa Fe trails connected western settlement to USA after [[Lousiona Purchase 1803]]
 
 
 Waterways like Missisippi and Missouri river connected the american interior.
@@ -60,7 +60,7 @@ Waterways like Missisippi and Missouri river connected the american interior.
 
 High population concentration:
 - Northeast corridor
-- Great lakes
+- [[Great Lakes|Great lakes]]
 - California coast
 - 
 Low Population Concentration:
@@ -82,7 +82,7 @@ Pacific NOrtwest: Forest Rain Small town imaginery
 California: Coastline, Entertainment 
 
 
-Route 66
+[[Route 66]]
 
 [[Steinbeck]] => California, migration, agriculture and the American West
 
@@ -94,4 +94,4 @@ Route 66
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Regions_MOC]]

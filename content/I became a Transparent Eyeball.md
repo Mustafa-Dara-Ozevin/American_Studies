@@ -1,5 +1,5 @@
 ---
-title: "I became a Transparent Ball"
+title: I became a Transparent Ball
 tags:
   - poetry
   - literature

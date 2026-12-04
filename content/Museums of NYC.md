@@ -10,15 +10,15 @@ aliases:
 # Museums of NYC  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+[[New York City]]'s major museums—including [[Metropolitan Museum of Art|The Met]], the [[Tenement Museum]], the [[American Museum of Natural History|American Museum of Natural Science]], and the Studio Museum in [[Harlem]]—preserve global art, immigrant histories, natural sciences, and Black diaspora culture. Together, they provide visual and spatial experiences that preserve collective memory and illuminate the city's identity.  
 ## Notes  
 
 
 ### The Met: Global Art Collection
 - The Metropolitan Museum of art founded to provide accessible art education
-- Temple of Dendur
+- [[Temple of Dendur]]
 - American Wings 
-- The Met Cloisters
+- [[The Met Cloisters]]
 
 ### Tenement Museum
 - founded in 1988 preserving immigrant stories 
@@ -52,4 +52,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Regions_MOC]]

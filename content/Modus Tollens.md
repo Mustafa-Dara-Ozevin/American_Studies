@@ -10,7 +10,7 @@ aliases:
 # Modus Tollens  
   
 ## Summary  
-Bir koşullu önermede ikinci önermenin değili alınırsa ilk önermenin değiline ulaşılır
+Bir koşullu önermede ikinci [[Önerme|önermenin]] değili alınırsa ilk önermenin değiline ulaşılır
 ## Notes  
 
 p -> q, ~q |= ~p
@@ -29,4 +29,4 @@ tersi olan {p -> q, ~q, p} tutarsız olduğuna göre iddiamız p -> q, ~q |= ~p 
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Sembolik_mantık_MOC]]

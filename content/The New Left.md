@@ -10,11 +10,11 @@ aliases:
 # The New Left  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+The New Left was a predominantly student-led political movement of the 1960s, anchored by organizations like Students for a Democratic Society (SDS), that broke from older Marxist labor politics to champion participatory democracy, racial equality, and campus free speech. Closely allied with the [[Civil Rights Movement]] and [[The Counter Culture]], it mobilized massive protests against the [[Vietnam War 1955-1975|Vietnam War]] before fragmenting late in the decade.
 ## Notes  
 # New Left and Counterculture
     
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_History_MOC]]

@@ -10,7 +10,7 @@ aliases:
 # Whatever works How to start and why it is so difficult  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This creative-fiction note outlines key analytical questions for reading for craft rather than just content, examining openings, suspense, character, setting, imagery, point of view, dialogue, and endings. It also includes the classic flash-fiction example "For sale: baby shoes, never worn."  
 ## Notes  
 - Why does this opening work?
 - Why did the author begin here?

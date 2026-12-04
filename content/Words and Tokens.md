@@ -13,10 +13,10 @@ aliases:
 # Words and Tokens  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This NLP note introduces tokenization—including Byte-Pair Encoding (BPE) and edit distance—and examines the complexities of defining words across written punctuation, spoken disfluencies, word types versus instances, and function versus content words. Because many languages lack orthographic word boundaries and constantly produce unknown words, it also covers subwords, morphemes (roots, affixes, and clitics), and morphological typology across isolating, synthetic, polysynthetic, agglutinative, and fusional languages.  
 ## Notes  
 - **[[Tokenization]]**, the act of out or tokenizing words from running text, is the first step of the modern [[NLP]]
-- How to reperesent words in characters? UTF-8, unicode, morpheme?
+- How to reperesent words in characters? [[UTF-8]], [[Unicode|unicode]], morpheme?
 - **[[BPE(Byte-pair encoding)]]** is an algorithm that automatically breaks up input text into tokens 
 - **[[Edit Distance]]** is an important metric that measures how similar to words are to each other based on the number of edits it takes to turn one into another
 
@@ -25,7 +25,7 @@ aliases:
 > They picnicked by the pool, then lay back on the grass and
 looked at the stars.
 
-- The sentence above has 16 or 18 words depending on if we count the punctuation or not. Punctuation is generally counted as separate words in LLMs
+- The sentence above has 16 or 18 words depending on if we count the punctuation or not. Punctuation is generally counted as separate words in [[LLM|LLMs]]
 - Spoken language introduces even more complications. What about *disfluencies* should they count as separate words?
 
 >I do uh main- mainly business data processing

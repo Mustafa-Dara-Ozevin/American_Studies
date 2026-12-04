@@ -10,7 +10,7 @@ aliases:
 # cp 3 Shaman  
   
 ## Summary  
-Chapter 3 of the [[Asian_American_Lit_MOC | Asian american lit]] staple [[The woman warrior]] by [[M. Hong Kingston]]. I focuses on the mother's ([[Brave Orchid]]) years at the med school and as a doctor.
+Chapter 3 of the [[Asian_American_Lit_MOC | Asian american lit]] staple [[The woman warrior]] by [[Maxine Hong Kingston|M. Hong Kingston]]. I focuses on the mother's ([[Brave Orchid]]) years at the med school and as a doctor.
 ## Notes  
 
 - Subjective narration again
@@ -30,7 +30,7 @@ Ghosts can be read in several ways:
 5. As a narrative device which Kingston uses to explore both Chinese and american culture 
 
 
-| [[Brave Orchid]] in China           | [[Brave Orchid]] in America                         |
+| [[Brave Orchid]] in [[China]]           | [[Brave Orchid]] in [[United States|America]]                         |
 | ----------------------------------- | --------------------------------------------------- |
 | A doctor                            | immigrant laborer                                   |
 | Professional Authority              | Economic Vulnerability                              |
@@ -46,7 +46,7 @@ Ghosts can be read in several ways:
 - Brave Orchid Tries to make herself busy all the time
 - Wants a home overfilled with relatives 
 - Loss of identity from the mother
-- Her Mother passes down her experience and her fears to [[M. Hong Kingston]]. And she accepts it as something to carry => Shrinking babies(her mother as a midwife),Sky covered with airplanes([[WW2]] Japanese China war) 
+- Her Mother passes down her experience and her fears to [[Maxine Hong Kingston|M. Hong Kingston]]. And she accepts it as something to carry => Shrinking babies(her mother as a midwife),Sky covered with airplanes([[WW2]] Japanese China war) 
 ---  
 
 ### **Related:**    

@@ -10,7 +10,7 @@ aliases:
 # Arab Oil Embargo  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Following the 1973 [[Yom Kippur War]] in which Egypt and Syria attacked Israel, [[OPEC]] embargoed oil shipments to the [[United States]] to punish its pro-Israel policies. Later, Jimmy Carter helped mediate a peace treaty between Israel and an Arab nation through the Camp David Accords.  
 ## Notes  
 -  Arab-Israeli Six-Day War 1967
 - 1973 on the Jewish high holy Day on Yom Kippur, Egypt and Syria attacked Israel

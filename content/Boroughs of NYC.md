@@ -10,7 +10,7 @@ aliases:
 # Boroughs of NYC  
   
 ## Summary  
-*Briefly summarize the concept here.
+[[New York City]], located at the mouth of the [[Hudson River]] with a natural harbor, comprises five boroughs—[[Manhattan]], [[Brooklyn]], [[Queens]], the [[Bronx]], and [[Staten Island]]—which were separate before the [[Great Consolidation of 1898]]. Consolidation enabled shared public infrastructure, trade, and economic growth, while each borough has developed its own distinct diversity and cultural identity.
 ## Notes  
 
 ### NYC as a Region
@@ -35,11 +35,11 @@ They were separate before 1989
 NYC diversity is distributed differently across different Boroughs
 
 
-Brooklyn 99
-Spider-Man
+[[Brooklyn Nine-Nine|Brooklyn 99]]
+[[Spider-Man]]
 Bronx Hip hop
-Gossip Girl
-Wu Tang clan
+[[Gossip Girl]]
+[[Wu-Tang Clan|Wu Tang clan]]
 
     
 ---  

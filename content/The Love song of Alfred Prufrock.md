@@ -9,7 +9,7 @@ A poem about overthinking everything
 
 T. S. Major name in [[Modernism]]
 
-example of modernist literature
+example of [[Modernist Literature|modernist literature]]
 
 - Alienation, overthinking and fear of social judgement
 

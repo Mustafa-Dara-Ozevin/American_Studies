@@ -4,7 +4,7 @@ tags:
   - literature
 ---
 
-Poetry, Identity and Harlem Renaissance
+Poetry, Identity and [[Harlem Renaissance]]
 
 - Express black identity without fear or shame 
 - Show real life of African american 

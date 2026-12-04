@@ -11,7 +11,7 @@ aliases:
 ## Summary  
 Zaman Felsefenin en çetrefilli konulardan biridir. Zamandan bağımsız bir doğru var mıdır? Zaman dışı sonsuzluk vs Zaman içi sonsuzluk vs Zamanlı gerçeklik
 ## Notes  
-- Zenon Paradoksları: Yolun her seferinde yarısını giderek asla hedefe varamazsın 
+- [[Zenon]] Paradoksları: Yolun her seferinde yarısını giderek asla hedefe varamazsın 
 - [[Aristotle]]'ın cevabı zaman süreklidir kesintili değildir. Zenon'un yaptığı gibi kesintili parçalara bölmek keyfi bir olumsuzlamadır 
 - [[Aristotle]]'a göre Zaman harakete bağlıdır
 - [[Newton]] mutlak yer ve zamanı savunur. Bundan yola çıkarak Deterministik[^1] bir evren öngürür

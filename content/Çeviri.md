@@ -11,7 +11,7 @@ aliases:
 # Çeviri  
   💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗
 ## Summary  
-💗 *Briefly summarize the concept here.*  
+💗 Bu not; anlam kaybı olmadan çevirinin mümkün olduğunu savunan eşdeğerlik ve *Tertium Comparationis* yaklaşımlarını, yönlü eşdeğerlik ile hedef okuyucuyu ve amacı merkeze alan Skopos kuramını ele almaktadır. Ayrıca Quine'ın Radikal Çeviri deneyi ve Gavagai problemi çerçevesindeki belirsizlik kuramı ile Derrida'nın çeviriyi bir risk alma eylemi olarak gören yapı-sökümcü bakış açısına değinilmektedir.  
 ## Notes  
 - 💗 *Eşdeğerliği* savunanlar bir dilden başka bir dile hiç anlam kaybetmeden çeviri yapılabileceğini savunur.
 - 💗 Bu gorüş her dilin kendi iç mantığı olduğunu savunan *Yapısalcılığa* karşı çıkar

@@ -10,7 +10,7 @@ aliases:
 # Edward Taylor  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Edward Taylor's poetry is characterized by a didactic, religious tone and themes of self-quest connected to the First Great Awakening. He expresses religious concepts of the human dimension through commonplace imagery.  
 ## Notes  
 
 - More didactic, religous tone in the poems
@@ -20,4 +20,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_Poetry_MOC]]

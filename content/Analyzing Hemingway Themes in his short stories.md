@@ -6,7 +6,7 @@ tags:
 
 
 
-## Iceberg Theory
+## [[Iceberg Theory]]
 
 ## Why is short stories are important
 
@@ -14,6 +14,6 @@ tags:
 
 
 
-Old Man and the Sea => Courage & Struggle 
-Hills like white elephants? => 
+[[The Old Man and the Sea|Old Man and the Sea]] => Courage & Struggle 
+[[Hills Like White Elephants|Hills like white elephants]]? => 
 

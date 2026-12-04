@@ -8,7 +8,7 @@ aliases:
 # Con. Int Asian Lit. 1  
   
 ## Summary  
-*Briefly summarize the concept here.* 
+This introductory note outlines the Contemporary Asian Literature course, listing upcoming works to be studied. Planned titles on the to-do list include *[[Minari]]* (2020) and *[[The woman warrior|The Woman Warrior]]*. 
 
 ## Notes  
 

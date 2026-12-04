@@ -4,7 +4,7 @@ tags:
 ---
 
 6
-Neo4J graph database
+[[Neo4j|Neo4J]] graph database
 ## Nodes
 
 ### President(Node)
@@ -108,7 +108,7 @@ label:work
 
 ### CulturalConcept (Node)
 
-- Name (American Exceptionalism, Manifest Destiny, Self-reliance, Frontier, Pragmatism)
+- Name ([[American Exceptionalism]], [[Manifest Destiny]], Self-reliance, Frontier, Pragmatism)
 - origin_age
 - definition
 
@@ -124,7 +124,7 @@ label:work
 
 (President)-->(President) [Succesor_of, vice_president_of]
 
-(Person)-->(Work) [advises_for, advises_against, advises_in] (Specifically for instances like Thomas Jefferson advising George Washington on the 1792 veto message)
+(Person)-->(Work) [advises_for, advises_against, advises_in] (Specifically for instances like [[Thomas Jefferson]] advising [[George Washington]] on the 1792 veto message)
 
 (Person)-->(Act/Bill) [sponspors]
 
@@ -165,7 +165,7 @@ label:work
   
 (Work)-->(HistoricalEvent) [references] (A general mention of a past or current event)
 
-(Work)-->(HistoricalEvent) [reacts_to] (A specific response to a crisis, such as Washington's reaction to the Whiskey Rebellion)
+(Work)-->(HistoricalEvent) [reacts_to] (A specific response to a crisis, such as Washington's reaction to the [[Whiskey Rebellion]])
 
 (Work)-->(HistoricalEvent) [celebrates] (Used for celebratory or anniversary addresses)
 

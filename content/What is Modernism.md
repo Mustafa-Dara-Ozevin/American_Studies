@@ -19,9 +19,9 @@ Main features:
 
 - Fragmentation:
 	- breaks in traditional narrative structure using non-linear it harder to understand and engage with
-	- Ulysses
-	- The waste land [[T.S. Eliot]]
-	- Violin and Candlestick - Georges Braque
+	- [[Ulysses]]
+	- [[The Waste Land|The waste land]] [[T.S. Eliot]]
+	- Violin and Candlestick - [[Georges Braque]]
 
 Alienation in Literature
 sign of personal dissatisfaction related to economic and political reasons
@@ -34,7 +34,7 @@ Experimentation
 innovative and often unconventional method taken by writes in order to
 
 - The breakdown of the public background of belief
-- Terrifying weapons of destruction in WW1
+- Terrifying weapons of destruction in [[World War I|WW1]]
 - Modern physics
 
 

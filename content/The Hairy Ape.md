@@ -8,7 +8,7 @@ tags:
 Is an example of [[Expressionism]]
 
 
-Written in 1921 bu Eugene O'Neill
+Written in 1921 bu [[Eugene O'neill|Eugene O'Neill]]
 
 
 

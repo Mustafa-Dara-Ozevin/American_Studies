@@ -10,7 +10,7 @@ aliases:
 # Allen Ginsberg Counterculture  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Post-[[World War 2|WWII]] American [[Conformism|conformity]], [[Consumerism|consumerism]], materialism, and [[Cold War]] anxieties spurred the rise of the Beat Generation and counterculture. Allen Ginsberg's works, such as *Howl* and *Wichita Vortex Sutra*, critique capitalist society (Moloch), explore the suffering of marginalized groups, and reject state war propaganda.  
 ## Notes  
 post-WW2:
 - Conformity

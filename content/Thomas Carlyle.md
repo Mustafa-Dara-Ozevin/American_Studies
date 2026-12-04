@@ -19,4 +19,5 @@ Thinker referenced by Martin in [[Martin Eden(Novel)]]
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Poetry_MOC]]
+- [[Literature_MOC]]

@@ -12,7 +12,7 @@ aliases:
 # Danny  
   
 ## Summary  
-A character in American History X, Derek's younger brother, who becomes influenced by neo-Nazi ideologies.  
+A character in [[American History X]], [[Derek]]'s younger brother, who becomes influenced by neo-Nazi ideologies.  
 ## Notes  
     
 ---  

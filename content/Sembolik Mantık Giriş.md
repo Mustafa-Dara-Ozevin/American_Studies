@@ -103,11 +103,11 @@ P v q
 
 
 
-***Modus Ponens***: Her önerme doğru olduğunda sonucu sağlıyorsa doğrudur
+***[[Modus Ponens]]***: Her [[Önerme|önerme]] doğru olduğunda sonucu sağlıyorsa doğrudur
 p ve q
 
 
-***Modus Tollens***: Eğer önermeler 
+***[[Modus Tollens]]***: Eğer önermeler 
 
 
 [[Totoloji]]: Bir şeyin kendine özdeş olduğunu belirtir.

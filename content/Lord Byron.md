@@ -10,7 +10,7 @@ tags:
 Described as "Bad, Mad and Dangerous to Know".
 Comes from very wealthy family.
 Inherited the Lord title. 
-Father of Ada Lovelace first computer programmer 
+Father of [[Ada Lovelace]] first computer programmer 
 Byronic Vampire - Stock character
 
 ## She Walks in Beauty

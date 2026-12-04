@@ -6,7 +6,7 @@ tags:
   - theatre
 ---
 
-Martin Crimp's "Not one of these people"
+[[Martin Crimp]]'s "Not one of these people"
 
 
 Crimp declares that he is "Satirist, not a moralist"

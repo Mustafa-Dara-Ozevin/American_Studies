@@ -29,6 +29,6 @@ Parmenides:
 		- Sokrates: Hayır bunların ideaları olamaz bunlar sadece bizim gördüklerimizdir. 
 		- Parmenides: Bunlar üzerine çok düşünme teorinin kendisine odaklan.
 	- Pay almak:
-		- Parmenides:  Pay alanlar ideanın tamamından mı yoksa bir kısmından mı pay alıyorlar?
+		- Parmenides: Pay alanlar ideanın tamamından mı yoksa bir kısmından mı pay alıyorlar?
 		- Sokrates: Ya tamamından ya parçasından pay alıyorlar, 3. bir şeçenek yok.
 		- 

@@ -5,8 +5,8 @@
 
 ### Home Rule with Limits
 
-- 1973. The Home Rule Act Creates an elected  mayor and 13-member Council for district
-- But Congress can still overrule the local laws through a review process
+- 1973. [[Home Rule Act of 1973|The Home Rule Act]] Creates an elected  mayor and 13-member Council for district
+- But [[U.S. Congress|Congress]] can still overrule the local laws through a review process
 
 
 ### A different Kind of Representation 

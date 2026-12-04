@@ -10,10 +10,10 @@ aliases:
 # Puritan Culture in [[New England]] 
   
 ## Summary  
-Englsih protestant that wanted to reofrm the Chruch of England from its Catholic practices
+Englsih protestant that wanted to reofrm the [[Church of England|Chruch of England]] from its Catholic practices
 ## Notes  
-- 1620 Plymounth Colony 
-- 1630 Massachussets colony: [[Winthtrop]] city on a hill
+- 1620 [[Plymouth Colony|Plymounth Colony]] 
+- 1630 [[Massachusetts Bay Colony|Massachussets colony]]: [[Winthtrop]] city on a hill
 - Reiligon infliunced everything
 - Close-knit communities beacuse of rock terrain
 - Compact towns with meeting houses

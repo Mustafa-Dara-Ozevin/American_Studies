@@ -22,7 +22,7 @@ Domestic living space, where family met and bonded, had become integrated with t
 
 ==Reinforced== a precise a set of values and beliefs that are firmly rooted in traditional patterns of: family, Home, Gender, Class and Race. 
 
-## [[Theodor Adorno]] => Culture Industry 
+## [[Theodor Adorno]] => [[Culture Industry]] 
 
 
 

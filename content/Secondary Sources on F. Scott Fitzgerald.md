@@ -24,7 +24,7 @@ criticism of modern times
 
 
 Common Themes Found:
-- American dream
-- Jazz Age
+- [[American Dream|American dream]]
+- [[Jazz Age]]
 - Moral decay 
 - love and illusion

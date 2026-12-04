@@ -10,7 +10,7 @@ aliases:
 # NYC in TV series  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+Television series use [[New York City]]'s neighborhoods, landmarks, and social status to drive narratives, contrasting "The Glamour City" of luxury with "The Everyday City" of daily struggle. Through examples like *[[Gossip Girl]]* (mapped by [[Upper East Side]] wealth and privilege) and *[[2 Broke Girls]]* (working-class hustle and the [[American Dream]]), the city emerges as a place of stark contrasts.  
 ## Notes  
 
 ### NYC as a television Setting
@@ -41,4 +41,5 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Regions_MOC]]
+- [[Culture_MOC]]

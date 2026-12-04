@@ -1,5 +1,6 @@
 1. [[İlkçağ_Giriş]]
 2. [[Pre-Sokratik Filozoflar]]
+	1. [[Anaximandros]]
 3. [[Sokrates Dönemi Şartlar]]
 4. [[Sofistler]]
 5. [[Sokrates]]

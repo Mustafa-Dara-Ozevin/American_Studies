@@ -9,12 +9,12 @@ tags:
 # Social and Economic changes after the war
 
 ## US joins the war
-- Wilson and society wanted neutrality and impartially
+- [[Woodrow Wilson|Wilson]] and society wanted neutrality and impartially
 - preparedness of war
 - Sympathy for Allied power despite neutrality
 
-Sinking of Lusitania changed the sentiment 
-Russian revolution and allies being in dire need further aggravated US
+Sinking of [[The Lusitania|Lusitania]] changed the sentiment 
+[[The Bolshevik Revolution|Russian revolution]] and allies being in dire need further aggravated US
 Declaring of War on Germany 
 
 Military contribution:
@@ -28,7 +28,7 @@ US rising to global power and broker(loans)
 Expanded Federal government power
 - rise of Nationalism
 
-## US before WW1
+## US before [[World War I|WW1]]
 
 ### Social aspects:
 - Woman fighting for Suffrage
@@ -43,7 +43,7 @@ Expanded Federal government power
 ## US After WW1
 ### Social Changes
 - Woman gained voting rights
-- The Harlem Renaissance
+- The [[Harlem Renaissance]]
 - Immigration restricted by the immigration act of 1924
 
 ### Economic Changes:

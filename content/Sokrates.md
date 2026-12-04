@@ -10,7 +10,7 @@ aliases:
 # Sokrates  
 ## Summary  
 
-Bazıları tarafından bir [[Sofistler || Sofist]] olarak görülür ama kendisi kimseye ders vermediği ve para almadığını söyler.  
+Bazıları tarafından bir [[Sofistler|Sofist]] olarak görülür ama kendisi kimseye ders vermediği ve para almadığını söyler.  
 
 ****
 

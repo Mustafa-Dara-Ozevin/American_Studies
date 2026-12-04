@@ -14,7 +14,7 @@ Keywords:
 - Hİtle/mussolini/Franco = Axis
 - Blitzkreig
 - Manchurian Crisis
-- Lend-Lease act
+- [[Lend-Lease Act|Lend-Lease]] act
 - Atlantic Chapter
 - ????
 
@@ -23,10 +23,10 @@ Keywords:
 ## Interbellum in America
 
 - *American public had a hard choice: Involve the country in a volatile world affairs or remain aloof and neural.*
-- United states may felt the urge to insulate itself from a wicked world, but it could hardly ignore its own emerging global interests. American businesses had a worldwide connections
+- [[United States|United states]] may felt the urge to insulate itself from a wicked world, but it could hardly ignore its own emerging global interests. American businesses had a worldwide connections
 - Spirit of isolation found other expressions as well:
 	- Higher tariffs
-	- Red Scare
+	- [[Red Scare]]
 	- Restrictive immigration policies
 
 
@@ -60,7 +60,7 @@ Japanese invasion of mainland china disrupted the Chinese market for American Bu
 
 In Latin America the spriti of peace and noninvolvement helped ally the long-festing resentment against "Yankee imperalism"
 The increasing tensions around the world leads America to transiton to a softer policies in South America.
-- Roosevelt pledged that United States would be a "Good Neighboor":
+- [[F.D Roosevelt|Roosevelt]] pledged that United States would be a "Good Neighboor":
 	- more reluctant to start military campaigns or apply embargoes 
 	- less reluctant to consult Latin American conturies
 - No nation "Has the right to intervene in internal affairs of another nation"
@@ -81,8 +81,8 @@ The increasing tensions around the world leads America to transiton to a softer 
 ## Italy and Germany
 
 - rise of Japanese militarist paralled the rise of fascist dictators in Italy and Germany
-- In 1922 Benito Mussolini had seized power in Italy. By 1925 he was wielding dictatorial power as Il Duce
-- Made Chancellor in Jan, 30 1940 Hitler swiftly won dictatorial powers
+- In 1922 [[Benito Mussolini|Benito Mussolini]] had seized power in Italy. By 1925 he was wielding dictatorial power as Il Duce
+- Made Chancellor in Jan, 30 1940 [[Adolf Hitler|Hitler]] swiftly won dictatorial powers
 - he aimed to unite all German Speakers
 
 ## The Mood in America
@@ -110,9 +110,9 @@ SU recognition (Litvinov - Roosevelt meeting)
 
 ## Atlantic Charter
 
-- Aug 1941, Roosevelt and Churchill had a secret meeting in a ship off the shore Newfoundland
+- Aug 1941, Roosevelt and [[Winston Churchill|Churchill]] had a secret meeting in a ship off the shore Newfoundland
 - Their joint stamtent called for the self-determination of all peoples, equal acces to raw materials, economic cooperation, Freedom of the seas, and a new system of a international security[^2].
-- In september it was announced that eleven anti-Axis bations, including the Soviet Union, had endorsed the charter.
+- In september it was announced that eleven anti-Axis bations, including the [[Soviet Union]], had endorsed the charter.
 - Remnisenct of Wilsonian Principles
 - Roosevelt didn't have the authority to drectly enter the war but he acted more and more provocativly 
 
@@ -125,7 +125,7 @@ SU recognition (Litvinov - Roosevelt meeting)
 - 1941 Japanese announces a protectorate over all Indochina
 - USA frozes all Japanese assets
 
-## Pearl Harbor (1941)
+## [[Pearl Harbor]] (1941)
 
 - Island in the middle of the pacific close to Hawaii 
 - Still considered a pinnacle of military planning and execution till today 
@@ -145,5 +145,5 @@ SU recognition (Litvinov - Roosevelt meeting)
 
 
 [^1]: Martha Gelthorn: **Travels with myself and the Other**, a book about Asian wars 
-[^2]: Later will turn into establishment of NATO
+[^2]: Later will turn into establishment of [[NATO]]
 [^3]: Banned export of American Products into japan

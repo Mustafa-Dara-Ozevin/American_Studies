@@ -6,7 +6,7 @@ tags:
 ---
 
 
-What is imagism
+What is [[Imagism|imagism]]
 
 - focuses on pressenting clear and precise image using direct, simple langauge
 - Rejected dramatic poetic language

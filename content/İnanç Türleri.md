@@ -14,7 +14,7 @@ Tanrının **Yaratıcı** özeliğini vurgular. Tanrı evreni yaratıktan son hi
 
 ## Panteizim
 
-Tanrının her şey, her yerde, ve ya her yerde olduğunu savunur. Tanrı doğanın bir parçasıdır. İradeli bir varlık değildir. Tanrı evrene dışsal değil içseldir. Spinoza en ünlü temsilcilerindendir.
+Tanrının her şey, her yerde, ve ya her yerde olduğunu savunur. Tanrı doğanın bir parçasıdır. İradeli bir varlık değildir. Tanrı evrene dışsal değil içseldir. [[Spinoza]] en ünlü temsilcilerindendir.
 
 ## Agnostizm 
 

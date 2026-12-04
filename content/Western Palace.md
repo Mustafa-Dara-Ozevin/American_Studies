@@ -10,7 +10,7 @@ aliases:
 # Western Palace  
   
 ## Summary  
-Story of [[Moon Orchid]]([[M. Hong Kingston]]'s aunt) coming to America and facing of with her husband who married again and started a new life in America. Takes place during the [[Vietnam War 1955-1975|Vietnam War]]
+Story of [[Moon Orchid]]([[Maxine Hong Kingston|M. Hong Kingston]]'s aunt) coming to [[United States|America]] and facing of with her husband who married again and started a new life in America. Takes place during the [[Vietnam War 1955-1975|Vietnam War]]
 ## Notes  
 - [[Brave Orchid]] waits for her sister [[Moon Orchid]] in Airport for 4 hours because they calculated the arrival time wrong. [[Brave Orchid]] scorns at her children for always wandering around and asking for food.
 
@@ -21,10 +21,10 @@ Story of [[Moon Orchid]]([[M. Hong Kingston]]'s aunt) coming to America and faci
 | Passive                     | Active       |
 | Pragmatic                   | Pampered     |
 | Voicing                     | Silent       |
-| Worked in China and America | Never Worked |
+| Worked in [[China]] and America | Never Worked |
 |                             |              |
 
-- [[Brave Orchid]] sees [[Fa Mu Lan]] cutout as just a "baby doll" while [[M. Hong Kingston]] saw her as a inspirational hero
+- [[Brave Orchid]] sees [[Fa Mu Lan]] cutout as just a "baby doll" while [[Maxine Hong Kingston|M. Hong Kingston]] saw her as a inspirational hero
 - [[Brave Orchid]] is restless to talk about how they would confront [[Moon Orchid]]'s husband. [[Moon Orchid]] delays the conversation, saying she needs to rest first
 - [[Brave Orchid]] pushes her to confront her husband and his new wife. [[Moon Orchid]]'s is reluctant saying she doesn't want to bother him.
 - [[Brave Orchid]] advises [[Moon Orchid]] to make life unbearable for the second wife so she leaves to make a second home.

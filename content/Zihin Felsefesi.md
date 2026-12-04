@@ -20,11 +20,11 @@ Zihin felsefesi teorileri ilk olarak dini düşüncelerle başlamıştır. Bu te
 |              | Duygu    | Uzam        |
 |              | İrade    | Yer kaplama |
 |              | Hissetme | Mekanik     |
-Öncüsü Descartes. Madde tanrı tarafından zihnin hizmetine sunulmuştur. 
+Öncüsü [[Descartes]]. Madde tanrı tarafından zihnin hizmetine sunulmuştur. 
 
 ### Fizikalizm - Materyalist
 
-Kökleri Antik Yunan **Atomcular** ve **Stoacılara** kadar uzanır.
+Kökleri Antik Yunan **Atomcular** ve **[[Stoacılık|Stoacılara]]** kadar uzanır.
 
 **Makine İnsan görüşü:** Nöroloji, Psikoloji, Psikiyatri gibi bilimlerinin sonunda fiziğe indirgenebileceğini iddia eder.
 
@@ -38,7 +38,7 @@ Kökleri Antik Yunan **Atomcular** ve **Stoacılara** kadar uzanır.
 - Yönelimsellik: Andre Berdson(??) Bilinç her zaman bir şeyin bilincidir = a priori. Dışsal kronolojik sıra vs içsel Süre(duree). Elan Vitale = canlılık sıçraması.  
 
 
-D. Hofstadher => Gödel, escher, Bach
+[[Douglas Hofstadter|D. Hofstadher]] => Gödel, escher, Bach
 
 
 [^1]: Madde ve ruhun birbirine indirgenemeyecek iki ayrı varlık olduğu düşüncesi

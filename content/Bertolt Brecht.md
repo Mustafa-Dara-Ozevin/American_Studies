@@ -31,7 +31,7 @@ Dramas include:
 Was a devoted [[Karl Marx | Marxist]] but unlike other leftist who thurned to realsim he found the social realistic form outdated. He believed it inspired inertia rather than action.
 Art for art = puerlille Indulgence
 
-Advocated "Epic Theater" instead a term borrowed from the director Edwin Piscator.
+Advocated "[[Epic Theater]]" instead a term borrowed from the director [[Erwin Piscator|Edwin Piscator]].
 
 He interrupted the Aristotelian flow which takes the casual chain of events as granted and explored what could be done to change the course of events.
 
@@ -88,7 +88,7 @@ against Gesamtkunwerk
 fashion something instructive and direct from the fun so that it would not simply be irrational. Libretto must not be sentimental or moral but to display sentimentality and morality.
 
 ### Set design
-Aimed to free the audience from the conformity of the theatre
+Aimed to free the audience from the [[Conformism|conformity]] of the theatre
 
 ## Theater for Pleasure or Theater for Instruction
 

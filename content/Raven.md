@@ -11,7 +11,7 @@ Young scholar symbolically trapped in his past/unconsciousness. To forget the tr
 
 Whether we are able to overcome loss or not? 
 
-Stanza 7 bird of Athena = symbolizing wisdom => Bird trying to get him to see the reality 
+Stanza 7 bird of [[Athena]] = symbolizing wisdom => Bird trying to get him to see the reality 
 
 Raven = IT/suppression of Lenore's death 
 

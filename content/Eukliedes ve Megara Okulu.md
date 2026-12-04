@@ -2,7 +2,8 @@
 title: "Eukliedes ve Megara Okulu"
 tags:
 aliases:
-  - "[]"
+  - Eukleides
+  - Megara Okulu
 ---
 
   ---  
@@ -16,4 +17,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[İlkçağ_MOC]]

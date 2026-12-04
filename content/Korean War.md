@@ -8,13 +8,13 @@ x"
 
 North Korea (soviet backed dictator) vs South Korea (U backed dictators)
 Both are threatening to unite the country by force
-Stalin gives go ahead to North Korea:
-- Establishment of NATO
-- US strong posturing in Europe and Middle east
+[[Stalin]] gives go ahead to North Korea:
+- Establishment of [[NATO]]
+- [[United States|US]] strong posturing in Europe and Middle east
 
 Stalin did not want a wider war
 
-Truman refused to call it a war instead called it "Police operation"
+[[Harry S. Truman|Truman]] refused to call it a war instead called it "Police operation"
 Long and costly war weakened Truman's standing a lot 
 
 

@@ -7,13 +7,13 @@ tags:
 
 # The Great Migration
 
-## Harlem as cultural center
+## [[Harlem]] as cultural center
 
 
-Langston Hughes
+[[Langston Hughes]]
 
-Zora Neale Hurston 
+[[Zora Neale Hurston]] 
 
-Cluade McKay
+[[Claude McKay|Cluade McKay]]
 
 

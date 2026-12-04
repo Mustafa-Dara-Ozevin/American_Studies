@@ -12,7 +12,7 @@ aliases:
 # Social Network  
   
 ## Summary  
-Directed by David Fincher, Screenplay by Aaron Sorkin. Based on "The Accidental Billionaires" by Ben Mezrich. Got Best adapted screenplay, original score and film editing 
+Directed by [[David Fincher]], Screenplay by [[Aaron Sorkin]]. Based on "The Accidental Billionaires" by [[Ben Mezrich]]. Got Best adapted screenplay, original score and film editing 
 
 > Who put the elf with no friends in charge of human communication - ERB
 
@@ -30,10 +30,10 @@ Directed by David Fincher, Screenplay by Aaron Sorkin. Based on "The Accidental 
 
 ### Main Characters
 
-- Mark Zuckerberg
-- Eduaordo Saverin
-- Sean Parker
-- Winklewoss Twins
+- [[Mark Zuckerberg]]
+- [[Eduardo Saverin|Eduaordo Saverin]]
+- [[Sean Parker]]
+- [[Winklevoss Twins|Winklewoss Twins]]
 - Other characters are underdeveloped because we see the movie through Mark's perspective and he does not care enough about other characters to get to know them
 
 ### Narrative Technique
@@ -56,12 +56,12 @@ Directed by David Fincher, Screenplay by Aaron Sorkin. Based on "The Accidental 
 - Seek validation
 - Gain visibility
 
-### Facebook becomes:
+### [[Facebook]] becomes:
 - A symbolic system of popularity
 - A digital hierarchy
 
 ### Relates to
-- Erving Goffman's [[performance theory]]
+- [[Erving Goffman]]'s [[performance theory]]
 - Digital Self-fashioning
 - Online Persona construction
 
@@ -85,7 +85,7 @@ Directed by David Fincher, Screenplay by Aaron Sorkin. Based on "The Accidental 
 
 ### Sean Parker introduces
 
-- Silicon Valley Ideology
+- [[Silicon Valley]] Ideology
 - Disruption culture
 - wealth obsession
 

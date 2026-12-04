@@ -14,3 +14,5 @@ tags:
 6. [[Bertolt Brecht]]
 7. [[The Caucasian Chalk Circle]]
 8. [[Theater of Absurd]]
+9. [[Luigi Pirandello]]
+10. [[Six Characters in search of an Author]]

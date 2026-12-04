@@ -96,11 +96,11 @@ aliases:
 ### Önemli İsimler 
 - [[Frege]]
 - [[Whitehead]]
-- [[Russel]]
+- [[Bertrand Russell|Russel]]
 - [[Quine]]
 - [[Pierce]]
     
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Sembolik_mantık_MOC]]

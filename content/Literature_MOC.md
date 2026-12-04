@@ -47,3 +47,7 @@ tags:
 37. [[Allen Ginsberg Counterculture]]
 38. [[Allen Ginsberg and Howl]]
 39. [[Zen Buddhism, psychodelic expreinces]]
+50. [[Gertrude Stein]]
+51. [[Lost Generation]]
+52. [[Rhetoric]]
+53. [[Rhetoric III]]

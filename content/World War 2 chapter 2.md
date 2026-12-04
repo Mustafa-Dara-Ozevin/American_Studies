@@ -10,22 +10,22 @@ tags:
 # Winning The Day
 
 ## D day - *June 6, 1944*
-- Stalin particular was asking for a second front aimed at dividing the axis powers. Churchill remained impartial
+- [[Stalin]] particular was asking for a second front aimed at dividing the axis powers. [[Winston Churchill|Churchill]] remained impartial
 - D day or **Operation Overlord** liberating France achieved this goal
 - *Saving private Ryan opening scene* is a good representation 
 - Amphibious Landing operation at Normandy region of France
-- 140,000 troops in the command of American general *Dwight D. Eisenhower*
+- 140,000 troops in the command of American general *[[Eisenhower|Dwight D. Eisenhower]]*
 - By late July, 1.4 million allied soldiers was fighting in France
 - *Morale bombardment* of Dresden and Berlin by Allied Powers killed thousand of civilians
-# Meeting at Washington D.C. - Dumbarton Oaks
+# Meeting at [[Washington D.C|Washington D.C.]] - Dumbarton Oaks
 
-The lessons from WW1 shaped american proposals. seeking long time peace US aimed at avoiding reparation debt fiasco post WW1
-- United Nations
+The lessons from [[World War I|WW1]] shaped american proposals. seeking long time peace [[United States|US]] aimed at avoiding reparation debt fiasco post WW1
+- [[United Nations]]
 	- 4 Policemen (US, Russia, China, UK)
 	- A preliminary charter was approved
 	- it provided Supreme Security Council (5 permanent members each with a veto) dominated by Great powers and weak general assembly
 
-# Yalta Conference & Flawed Peace
+# [[Yalta Conference]] & Flawed Peace
 
 - Located in Crimea
 - Soviet continued to occupy the lands they liberated from the axis. And installed a puppet government in Poland. Pre-war leader exiled in Britain 
@@ -62,6 +62,6 @@ The lessons from WW1 shaped american proposals. seeking long time peace US aimed
 
 # Postdam Conferemce
 
-- Roosevelt was elected for the unprecedented fourth time. Roosevelt's vice president was uninformed about the foreign policy
-- Truman novice at international policy found himself in Potsdam conference, learned the test of the Trinity(atomic bomb) was successful and thought he didn't need Soviets in fighting Japan.
+- [[F.D Roosevelt|Roosevelt]] was elected for the unprecedented fourth time. Roosevelt's vice president was uninformed about the foreign policy
+- [[Harry S. Truman|Truman]] novice at international policy found himself in Potsdam conference, learned the test of the Trinity(atomic bomb) was successful and thought he didn't need Soviets in fighting Japan.
 - However Roosevelt secretly promised Soviets land from Japanese war holding in exchange for war help 

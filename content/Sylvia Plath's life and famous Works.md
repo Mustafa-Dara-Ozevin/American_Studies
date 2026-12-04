@@ -23,7 +23,7 @@ Early writing: high technical skills, traditional forms, strong rhyme control
 Last period: Fleeing imaginary
 Perfectionism both strength and burden
 Cultural Expectations 
-Confessional Poetry
+[[Confessional Poetry]]
 ### Daddy
 
 - Confessional and personal voice
@@ -37,7 +37,7 @@ Confessional Poetry
 - Dark irony and defiance
 
 Changes the gender of Lazarus in biblical myths transforming it to a story about woman survival, suffering and struggle 
-### The Bell Jar
+### [[The Bell Jar]]
 
 - Confessional and hones tone
 - Mental illness and depression
@@ -49,4 +49,4 @@ Changes the gender of Lazarus in biblical myths transforming it to a story about
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Literature_MOC]]

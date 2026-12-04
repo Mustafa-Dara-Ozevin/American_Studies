@@ -20,7 +20,7 @@ persona yearns and mourns after the woman figure but also gets a **sickly pleasu
 
 # I Travelled Among Unknown Men
 
-Lovesickness is accompanied by Homesickness to England. Persona discovers his love for England when he travells oversea to European mainland. Once again the love is more intensified when the source of love is lost. Lucy takes a role of Muse that gives the poet to power to write.
+Lovesickness is accompanied by Homesickness to [[England]]. Persona discovers his love for England when he travells oversea to European mainland. Once again the love is more intensified when the source of love is lost. Lucy takes a role of Muse that gives the poet to power to write.
 
 
 # A Slumber Did My Spirit Seal

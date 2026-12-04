@@ -10,7 +10,7 @@ aliases:
 # Martin Eden w5
   
 ## Summary  
-*Briefly summarize the concept here.*  
+In Chapters 22–26 of *[[Martin Eden(Novel)|Martin Eden]]*, Martin's engagement to Ruth strains under poverty and rejection as his pursuit of beauty becomes increasingly despotic and his alienation from both the bourgeoisie and proletariat deepens. After receiving five dollars for "The Ring of Bells," enduring illness, and losing his connection with Professor Caldwell, Martin turns to Nietzschean individualism and Longfellow's death imagery while pleading for Ruth's compassion.  
 ## Notes  
 
 ### Chapter 22
@@ -37,7 +37,7 @@ aliases:
 
 - He moves next to Maria Silva a woman is 7 children. [[Eden]] is once again placed close to his roots.
 
- > Beauty is truth, truth beauty, - that is all Ye know on earth, and all ye need to know - John Keats, Ode on a Grecian Urn
+ > Beauty is truth, truth beauty, - that is all Ye know on earth, and all ye need to know - [[John Keats]], Ode on a Grecian Urn
  
  - [[Martin Eden|Eden]] isn't judgmental against his class anymore.
 
@@ -92,7 +92,7 @@ aliases:
 - [[Jack London]] makes the reader believe in the super human effort and success of [[Martin Eden]] but from this point on his connection from the world is cut one after another. He is alienated from Bourgeois and Proletariat.
 - he wonders where are the great minds who he read the books of.
 - He reads his poem about his sister Mryian to her and her fiance but they get unconformable about it.
-- Übermensch against Flock ⇒ [[Nietzche]] an anti public perspective is seen in his thoughts
+- Übermensch against Flock ⇒ [[Nietzsche|Nietzche]] an anti public perspective is seen in his thoughts
 - [[Thomas Carlyle]] ⇒ Heroism
 - I must achieve the impossible - Martin Eden
 - [[Horkheimer]] [[Eclipse of Reason]] part 4: Rise and Fall of Person ⇒ 

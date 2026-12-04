@@ -12,7 +12,7 @@ aliases:
 ## Summary  
 | 
 ## Notes  
-- Rhode island => stuffed Clam
+- [[Rhode Island|Rhode island]] => stuffed Clam
 
 1. Indegionus foundations
 	1. Three sister: Corn, beans and squash
@@ -22,15 +22,15 @@ aliases:
 3. Immigrant Influence
 
 ### States
-- Maine
+- [[Maine]]
 	- Lobster => Poor people's meal
-- Vermont
+- [[Vermont]]
 	- Maple Syrup => Native American was first to extract it
-- New Hampshire
+- [[New Hampshire]]
 	- Apple Cider => in 18th century drinking water was often dirty so they drank apple cider
-- Massachusetts
+- [[Massachusetts]]
 	- Clam Chowder
-- Connecticut
+- [[Connecticut]]
 	- Lobster Roll
 	- Apizza => White clam pie
 - Rhode Island

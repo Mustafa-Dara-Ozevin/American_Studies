@@ -10,7 +10,7 @@ aliases:
 # Martin Eden W6  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+In the final chapters of *[[Martin Eden(Novel)|Martin Eden]]*, Martin forms a deep intellectual bond with the poet Russ Brissenden (a stand-in for George Sterling), explores Nietzsche's concept of the *Übermensch* versus the Last Man, and resists Brissenden's push toward socialism as a communal anchor. Following Brissenden's suicide and a final confrontation with Ruth, Martin achieves literary success but finds life meaningless, ultimately taking his own life at sea.  
 ## Notes  
 
 ### Chapter 30
@@ -69,7 +69,7 @@ aliases:
 	- It conflicts with his sense of beauty just like opera singers did
 ### Chapter 37
 
-- [[Nietzche]] is the new obsession of [[Martin Eden|Eden]]. He has a heated argument with judge Blount which he accuses everyone but himself of being communists. 
+- [[Nietzsche|Nietzche]] is the new obsession of [[Martin Eden|Eden]]. He has a heated argument with judge Blount which he accuses everyone but himself of being communists. 
 - [[Martin Eden]] is only exact representation of Übermensch in literature.
 - [[Nietzsche]] never created a character which directly represented Übermemnsch only ones that prophetize it like ([[Zharathustra]] and Mad-man). 
 
@@ -111,7 +111,7 @@ aliases:
 ### Chapter XLVI
 
 - Martin travels first class for the first time. Being able to 
-- Swinburne "Death man rise up never"
+- [[Algernon Charles Swinburne|Swinburne]] "Death man rise up never"
 - [[Martin Eden|Eden]] commits suicide 
 - His journey starts with Swinburne and ends with Swinburne. Starts as a ship worker end as a first class passenger. 
 - Tries to sunk deep into the water so he won't be able to be rescued.

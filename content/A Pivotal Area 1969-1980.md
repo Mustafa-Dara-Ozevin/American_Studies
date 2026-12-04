@@ -28,7 +28,7 @@ aliases:
 ### Colorful Activism
 
 Mexican Americans => Brown Power
-African Americans => Black Power
+African Americans => [[Black Power]]
 Native Americans => Red Power
 
 Native American activism:
@@ -43,13 +43,13 @@ The rights gained:
 - end of sex-segregated help wanted ads
 
 - Opposition to Woman's movement
-- STOP-ERA movement
+- STOP-[[ERA]] movement
 
 ### Gay Liberation
 - Period of Discrimination 
 - Consensual sexual intercourse was illegal in almost every state
 - Until 1973 homosexuality was labeled a mental disorder 
-- Symbolic beginning of the movement: Police raid on a gay bar in Greenwich village(1969) For the first time police was protested in **Stonewall Riots**
+- Symbolic beginning of the movement: Police raid on a gay bar in [[Greenwich Village|Greenwich village]](1969) For the first time police was protested in **[[Stonewall]] Riots**
 - **Gay Power**
 - Affirmative action => [[LB Johnson]] believed that just having equal rights were not enough there also should be equal opportunities:
 	- "Not just legal equality... but equality as a fact and equality as a result"
@@ -57,18 +57,18 @@ The rights gained:
 
 ### [[Nixon]], [[Kissinger]] and the World
 - [[Nixon Doctrine]]:
-	- Us would continue to provide financial aid to allies in Asia and elsewhere but they should not count on US troops
+	- Us would continue to provide financial aid to allies in Asia and elsewhere but they should not count on [[United States|US]] troops
 - [[Detente]]:
 	- Measured cooperation with Soviets. Comes from the French word for "relaxation"
 	- The major aim was the check soviet expansion and limit the soviet arms buildup. 
 	- Control the revolutions in the third world
 
 ### Crisis of Leadership & [[Watergate Scandal]] 
-- Interlocking political scandals of the administration of U.S. Pres. Richard M. Nixon that were revealed following the arrest of give burglars at DNC headquarters in the Watergate office-apartment-hotel complex in Washington D.C..
+- Interlocking political scandals of the administration of U.S. Pres. Richard M. Nixon that were revealed following the arrest of give burglars at DNC headquarters in the Watergate office-apartment-hotel complex in [[Washington D.C|Washington D.C.]].
 - Facing likely impeachment for his role in covering up the scandal. Nixon became the only U.S. president to resign.
 - The [[Watergate Scandal]] shook the confidence of American citizens in the their government. 
-- I also prompted Congress to reevaluate the balance of power between executive and legislative branches:
-	- War Powers Act
+- I also prompted [[Congress]] to reevaluate the balance of power between executive and legislative branches:
+	- [[War Powers Act]]
 	- Budget and Impoundment control act 
 
 ### [[Ford]]'s Presidency
@@ -105,15 +105,15 @@ The rights gained:
 ### [[Arab Oil Embargo]]
 - Arab-Israeli Six-Day War 1967
 - 1973 on the Jewish high holy Day on Yom Kippur, Egypt and Syria attacked Israel
-- In order to punish US for pro-Israel policies OPEC embargoed oil shipments to the US
+- In order to punish US for pro-Israel policies [[OPEC]] embargoed oil shipments to the US
 - [[Jimmy Carter]] manager to meditate a peace treaty between Israel and an Arab nation called [[Camp David Accords]]
 
 ### [[Soviet Invasion of Afghanistan]]
-- ==Carter Doctrine==: Asserted that the US would intervene, unilaterally and military if Soviet aggression threatens the petroleum-rich Persian Gulf
+- ==[[Carter Doctrine]]==: Asserted that the US would intervene, unilaterally and military if Soviet aggression threatens the petroleum-rich Persian Gulf
 - Remote mountainous country that had a strategically significant location
 - Fulcrum of the *Great Game* => The contest between Great Britain and Russia for the control of Central Asia and India
 - Red Army entered the country to help the faltered communist government against Muslim rebels
-- [[Jimmy Carter]] stopped grain and high technology shipments to USSR also authorized the CIA to distribute aid to rebelling **Mujaheddin** 
+- [[Jimmy Carter]] stopped grain and high technology shipments to [[Soviet Union|USSR]] also authorized the [[CIA]] to distribute aid to rebelling **Mujaheddin** 
 - 
 
 

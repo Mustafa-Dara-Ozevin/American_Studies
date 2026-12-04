@@ -4,7 +4,7 @@ tags:
   - culture
 ---
 
-1997 American political satire movie. Loosely based on the novel *American Hero*
+1997 American political satire movie. Loosely based on the novel *[[American Hero]]*
 
 Producer (Stainley Motss)
 Corad Brean (De niro)
@@ -13,7 +13,7 @@ sgt. William Schumann
 
 ## [[Ferdinand De Saussure]] & Semiotics
 
-Radically broke with 19th century linguistics and philology. Language, is a system of signs which should not be studied diachronically, but synchronically. *Structuralism*: What is important is structure of the language not history of it. 
+Radically broke with 19th century linguistics and philology. Language, is a system of signs which should not be studied diachronically, but synchronically. *[[Structuralism]]*: What is important is structure of the language not history of it. 
 - Signifier: Sound-image or its graphic equivalent denotation 
 - signified: Concept or meaning
 Relation between signifier and signified is **arbitrary** and **conventional**. *Cultural* and *historical* convention also governs the relation between the whole sign and what it refers to.
@@ -45,7 +45,7 @@ America Hera that appeared as Wag the Dog (1997) turned into an iconic movie tha
 
 - Story to tell => Foreshadowing of Motss death
 - Fuck freedom they want to destroy our way of life 
-- Suitcase bomb in the Canada 
+- Suitcase bomb in the [[Canada]] 
 - Public doesn't need to know
 
 ## Filming of the Albanian Girl

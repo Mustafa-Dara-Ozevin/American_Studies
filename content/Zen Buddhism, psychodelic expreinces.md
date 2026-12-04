@@ -20,4 +20,4 @@ The word "Zen" is the Japanese pronunciation of the Chinese "Zen"
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Literature_MOC]]

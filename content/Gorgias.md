@@ -16,7 +16,7 @@ aliases:
 ## Notes  
 
 - Elde kalan teş sey dil ve retoriktir
-	- Parmanides'in varlık düşüncedir sözünü düşünülen var değildir gibi bir anlayışla daha ileri götürmüştür
+	- [[Parmenides|Parmanides]]'in varlık düşüncedir sözünü düşünülen var değildir gibi bir anlayışla daha ileri götürmüştür
 - Hakikat bilinemez ve iletilemez anca bir δοχα[^1] oluşturabilir
 - İkna edebilen bir retorik ustası hsatasını ilacını almaya ikna edemeyen bir hekimden daha iyidir
 - 
@@ -24,6 +24,6 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[İlkçağ_MOC]]
 
 [^1]: Kanaat

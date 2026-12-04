@@ -21,7 +21,7 @@ Mustafa Pegasus'a inanıyor => Doğruluk değeri *var*
 Peki "Pegasus yoktur" cümlesi doğru mudur?
 
 
-[[Russel]]'ın çözümü tasvir teorisi
+[[Bertrand Russell|Russel]]'ın çözümü tasvir teorisi
 ## Tasvir Teorisi
 
 Pegasus yoktur
@@ -46,7 +46,7 @@ Bir Pegasus hakkında söylebileceğiniz her şey yanlıştır çünkü Pegasus 
 
 
 # [[L. Wittgenstein]]
- [[Russel]]'ın öğrencisidir. *Tractus Logico-Philosophicus* - Wittgenstein'ın yayınlanan tek eseri. Tüm felsefi sorunları çözdüğünü iddia eder. Kitap 7 cümle ve analitik çözümlerini içerir. 
+ [[Bertrand Russell|Russel]]'ın öğrencisidir. *Tractus Logico-Philosophicus* - Wittgenstein'ın yayınlanan tek eseri. Tüm felsefi sorunları çözdüğünü iddia eder. Kitap 7 cümle ve analitik çözümlerini içerir. 
 
   
 1. Dünya Var olan/olgu halinde olan tek şeydir:

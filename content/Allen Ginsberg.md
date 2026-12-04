@@ -15,10 +15,10 @@ Born to Jewish family in 1926. Was a prominent figure in many different social a
 
 ### Howl
 - manifesto of [[Beat Generation]]:
-	- Sick of militarism, consumerism, conformism, mainstream [[American Dream]]
+	- Sick of militarism, [[Consumerism|consumerism]], [[Conformism|conformism]], mainstream [[American Dream]]
 	- Dedicated to Carl Solomon
 - Style & Form:
-	- Stream of consciousness
+	- [[Stream of Consciousness|Stream of consciousness]]
 	- Broken into lines in which he would needs to take breaths
 	- Anaphora => inspired by [[Walt Whitman]]
 	- cataloging
@@ -34,7 +34,7 @@ Born to Jewish family in 1926. Was a prominent figure in many different social a
 
 ### Social Matters
 
-- Vietnam war, gay rights, drugs
+- [[Vietnam War 1955-1975|Vietnam war]], gay rights, drugs
 - Accredited with coining the term *"Flower Power"*
     
 ---  

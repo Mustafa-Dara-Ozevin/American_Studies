@@ -7,16 +7,16 @@ tags:
 
 About Great Gatsby:
 
-Based on american Novel by F. Scott Fitzgerald
+Based on american Novel by [[F. Scott Fitzgerald]]
 
 Old money vs New Money
 
-The roaring twenties = jazz age = background of the the era:
+The [[Roaring Twenties|roaring twenties]] = [[Jazz Age|jazz age]] = background of the the era:
 - Prohibition
 - spending boom
 - Materialistic society
 - 
-Corruption of American dream by materialistic society
+Corruption of [[American Dream|American dream]] by materialistic society
 
 1. Th green light
 Symbolizes the american dream and upper class, luxurious life and the dark symbolizes its materialistic superficial side 

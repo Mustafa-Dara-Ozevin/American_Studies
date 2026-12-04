@@ -12,7 +12,7 @@ aliases:
 # Samuel Taylor Coleridge  
   
 ## Summary  
-English Romantic poet, famous for "The Rime of the Ancient Mariner" and "Kubla Khan".  
+English [[Romanticism|Romantic]] poet, famous for "[[The Rime of the Ancient Mariner]]" and "[[Kubla Khan]]".  
 ## Notes  
     
 ---  

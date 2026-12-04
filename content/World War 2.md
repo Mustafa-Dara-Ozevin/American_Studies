@@ -7,13 +7,13 @@ tags:
   - american-history
 ---
 
-1. What brought the United States into the war?
+1. What brought the [[United States]] into the war?
 2. What military, diplomatic and social factors influenced decisions about how to fight the second world war?
 3. How did the ww2 transfor the united states? 
 
 - United states was the only nation that survived WW2 largely unscathed which will contribute to its rise to global hegenomom. Mainly because there were no battles in the U.S soil
 - War will cause internal changes as well:
-	- second red scare
+	- second [[Red Scare|red scare]]
 	- right movements
 	- the motto of: "Spending out the depression"
 
@@ -26,7 +26,7 @@ tags:
 - pg 693 in coursebook
 - In 1940s as US companies started producing ammunition for allies.
 - wartime needs created a new relationship between science and U.S. Militray. Millions of dollars of research funds went to AMerican universities
-- One of these programs were Manhattan project: The scientist who fled the Nazi germany convinced Roosevelt that Germany was working on a atomic weapon and Roosevelt was deteriment to beat them to it.
+- One of these programs were Manhattan project: The scientist who fled the Nazi germany convinced [[F.D Roosevelt|Roosevelt]] that Germany was working on a atomic weapon and Roosevelt was deteriment to beat them to it.
 ![[Pasted image 20260227095719.png]]
 
 ## Jobs & Racism on the home front
@@ -35,7 +35,7 @@ tags:
 - Black-troops & Racism in army
 - Black war workers & racism (race riot of 1943)
 - Mexican-Americans (Bracero program)
-- **Double V**: Victory at home and abroad. NAACP and Congress of Racial Equality (CORE) highlighted the similarities between Nazi beliefs and Jim Crow Segregation. took action for African american rights.
+- **Double V**: Victory at home and abroad. [[NAACP]] and [[Congress]] of Racial Equality ([[CORE]]) highlighted the similarities between Nazi beliefs and Jim Crow Segregation. took action for African american rights.
 - ![[Pasted image 20260227101123.png]]
 - Segregated Military: Army argued their priority was to defeat the axis and it was no time to integrate the army
 - Bracero program: Cross border work program. About 200 thousand workers were offered temporary jobs to fill the empty farming jobs. 
@@ -63,7 +63,7 @@ First, second and third generation Japanese citizens had to sell their property 
 
 ## America and the Holocoust
 
-As early as 1942, American newspapers reported the "mass sluaghter" of Jews and other "undesirables" (Gypies, homosexuals, the physically and mentally handicapped) under Hitler. Many Americans, having been taken by manufacturated atrocity tales in WW1, wrongly discounted these stories. But Roosevelt knew the existence og Nazi death camps capable of killing up to 2000 people an hour using the gas Zyklon-B
+As early as 1942, American newspapers reported the "mass sluaghter" of Jews and other "undesirables" (Gypies, homosexuals, the physically and mentally handicapped) under [[Adolf Hitler|Hitler]]. Many Americans, having been taken by manufacturated atrocity tales in [[World War I|WW1]], wrongly discounted these stories. But Roosevelt knew the existence og Nazi death camps capable of killing up to 2000 people an hour using the gas Zyklon-B
 
 
 

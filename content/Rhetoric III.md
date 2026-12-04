@@ -29,7 +29,7 @@ aliases:
 - Status quo ante bellum => situation before the war
 - Statüko => Siyasette statüko yanlısı devleteler, ulusal veya uluslarası düzeni değistermek istemeyenleri ifade eder.
 - Deus Ex Machina: God from the machine
-- Homo Homi*ni* lupus: Man is the wolf of men - **Thomas Hobbes**
+- Homo Homi*ni* lupus: Man is the wolf of men - **[[Thomas Hobbes|Thomas Hobbes]]**
 - 
 - **French**:
 	- Femme Fatale => a woman who attracts men by an aura of charm and mystery
@@ -45,7 +45,7 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Literature_MOC]]
 
 
 [^1]: Vita => *life* in latin

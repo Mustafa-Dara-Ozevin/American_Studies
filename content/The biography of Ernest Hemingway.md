@@ -10,7 +10,7 @@ simple and direct style that carried deep meaning. Adventurous life style and la
 
 
 
-^^^ Iceberg theory 
+^^^ [[Iceberg Theory|Iceberg theory]] 
 
 writer should only show the surface 
 Emotion and deeper meaning should be understood by the reader 
@@ -28,17 +28,17 @@ Oak Park school newspaper
 Did not go to college instead start working at Kansas Start newspaper 
 
 
-WW1 
+[[World War I|WW1]] 
 got fragged but still carried another soldier to safety gaining Italian medal of honor
-suffered from shell-shock 
+suffered from [[Shell Shock|shell-shock]] 
 
 Got rejected and called "Boyish crush"
 
 
-Paris life:
+[[Paris]] life:
 
 - creativity and exposure to new ideas
-- lost generation 
+- [[Lost Generation|lost generation]] 
 
 
 Married Hadley Richardson in 1921. Had an affair and divorced in 1927. 4 months later married the woman he had an affair with 
@@ -63,7 +63,7 @@ Became "Papa Hemingway"
 
 
 Literary tirumph:
-The pld man and the Sea
+[[The Old Man and the Sea|The pld man and the Sea]]
 
 set in Cuba
 gained Nobel Prize 

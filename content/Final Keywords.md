@@ -15,7 +15,7 @@ aliases:
 # Final Keywords  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+This checklist organizes key historical terms, events, and figures for an American History final exam across Chapters 29, 30, 31, and the [[Vietnam War 1955-1975|Vietnam War]]. Topics span post-[[World War 2|WWII]] domestic developments, the [[Cold War]], the Civil Rights Movement, and 1970s–1980s [[United States|U.S.]] politics.  
 ## Notes  
  
 ### Chapter 29
@@ -93,4 +93,4 @@ aliases:
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_History_MOC]]

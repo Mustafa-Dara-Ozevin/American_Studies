@@ -16,4 +16,4 @@ Protogonist of [[Martin Eden(Novel)]]. 21 year old sailor who takes up writing t
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[American_Novel_MOC]]

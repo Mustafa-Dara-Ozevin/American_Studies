@@ -2,7 +2,7 @@
 title: "Protogoras"
 tags:
 aliases:
-  - "[]"
+  - Protagoras
 ---
 
   ---  
@@ -17,19 +17,19 @@ En ünlü [[Sofistler]]den
 - [[Pericles]]'le çağdaş ve arkadaş
 - Yasa koyucu olarak yeni kurulan kentlere gönderiliyor
 - Koyduğu yasaların demoktratik olduğu söyleniyor ama kesin değil
-- Tanrıtanımazlıkla suçlandığı için bir dönem Atinayı terk etmek zorunda kalıyor
+- Tanrıtanımazlıkla suçlandığı için bir dönem [[Atina]]yı terk etmek zorunda kalıyor
 - ***Tanrılar Üzerine*** eserinde "Tanrılara gelince onların ne var olup olmadığını ne de şekillerini biliyorum"
 - Tanrı merkezçilikten İnsan merkezciliğe geçiş
 - TAm biir görelilik mi yoksa ahlaki görelilik 
 - ti/pragma vs chrematon
-- Zeus insanlara acıdığı için insanlara Adalet ve utanç duygusu verir
+- [[Zeus]] insanlara acıdığı için insanlara Adalet ve utanç duygusu verir
 - insandan kasıt site/devlet mi bireysel yoksa insan doğası mı kesin değil
 - Mutlak değil göreli varoluş 
 - Bir khremanın ne, nasıl ve hamgi ölçüde olduğu, onun kendisinden soyutlanamayacağı kullanım alanında belirlenir
 - Pragma değil Kherma bir çeşit süreç felsefesine yol açıyor
 - Farklı görüşler arasındaki ayrı hangisinin daha doğru olduğu değil hangisi daha sağlam ve faydalı
-- iyi ve kötü mutlak değil. Göreli (Modern felsefede [[Nietzche]] ile geri dönecek)
--  [[Utilitarianism || faydacı]] bir filozof değil ama esintitilerini taşıyor. Bunu matematikleştirecek bir epistoelajik bir yorumu yok
+- iyi ve kötü mutlak değil. Göreli (Modern felsefede [[Nietzsche|Nietzche]] ile geri dönecek)
+-  [[Utilitarianism|faydacı]] bir filozof değil ama esintitilerini taşıyor. Bunu matematikleştirecek bir epistoelajik bir yorumu yok
 - Düzene karşı/anarşist değil
 - iyi ve adil olan yasalarla ifade edilmelidir
 - Tam bir [[Hukuksal pozitivizm]][^1] değil uzlaşmacı bir tavır var. Şartlar değiştikçe yasalar değişebilir 

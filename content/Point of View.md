@@ -50,7 +50,7 @@ Who speaks? To whom? In what form? at what distance?
 - Restricts narration to externally observable facts.
 - The reader recives what can be seen, hear, smelled, tasted or touched
 - there is no direct revelation of the characters thoughts and no explanatory comments. 
-- Example: [[Ernest Hemingway]] "Hills like White Elephants"
+- Example: [[Ernest Hemingway]] "[[Hills Like White Elephants|Hills like White Elephants]]"
 - Effect: readers discover what is happening rather than being told what to think
 
 ### Second person: making "you" the character
@@ -65,7 +65,7 @@ Who speaks? To whom? In what form? at what distance?
 | ----------------------- | -------------------------------------------------- |
 | "I" tells its own story | I tells the story of someone else                  |
 |                         | May interpret, narrate, protect the main character |
-|                         | Nick Carraway                                      |
+|                         | [[Nick Carraway]]                                      |
 
 ### To whom is the story being told?
 
@@ -83,4 +83,4 @@ Who speaks? To whom? In what form? at what distance?
 ---  
 
 ### **Related:**    
-- [[Map of Content related to this]]
+- [[Creative_Fiction_MOC]]

@@ -10,7 +10,7 @@ aliases:
 # Jane Coleman Turnell  
   
 ## Summary  
-a profilic Massachsetts poet, wrote of 18th century rural life, local affairs, childbirth and death. 
+a profilic [[Massachusetts|Massachsetts]] poet, wrote of 18th century rural life, local affairs, childbirth and death. 
 ## Notes  
 
 

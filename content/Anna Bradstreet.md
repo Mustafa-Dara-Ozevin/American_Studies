@@ -10,7 +10,7 @@ aliases:
 # Anna Bradstreet  
   
 ## Summary  
-Was one of prominent [[American Poetry Colonial Period]]. Come from a succesfull family. His father was the founder of the colony she lived in. Famous for her satiric criticism of Patricarchial Puritan Society
+Was one of prominent [[American Poetry Colonial Period]]. Come from a succesfull family. His father was the founder of the colony she lived in. Famous for her satiric criticism of Patricarchial [[Puritanism|Puritan]] Society
 ## Notes  
 
 ***The Author to Her Book***: 

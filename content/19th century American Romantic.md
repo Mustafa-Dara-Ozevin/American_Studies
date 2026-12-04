@@ -10,7 +10,7 @@ aliases:
 # 19th century American Romantic  
   
 ## Summary  
-*Briefly summarize the concept here.*  
+19th-century American Romanticism (c. 1820–1865) was a literary and philosophical movement that reacted against [[Enlightenment]] rationalism and industrialization by championing emotion, individualism, and the [[Sublime|sublime]] power of nature. While [[Transcendentalism|Transcendentalists]] such as [[Ralph waldo Emerson]] and [[Henry David Thoreau]] celebrated self-reliance and spiritual unity with the natural world, [[Dark Romanticism|Dark Romantics]] like [[Edgar Allan Poe]] and [[Nathaniel Hawthorne]] explored psychological terror, guilt, and the irrational. Together with poets like [[Walt Whitman]] and [[Emily Dickinson]], the movement helped forge a distinctly American literary identity.
 ## Notes  
 
 ### [[Edgar Alan Poe]] 

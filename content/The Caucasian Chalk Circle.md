@@ -42,13 +42,13 @@ at the beginning of the scene. the siner again announces that the famous Chalk c
 - The notion of justice
 - The struggle between the upper class and the lower class
 
-Brecht challenged 
+[[Bertolt Brecht|Brecht]] challenged 
 
 
 
-## Features of Epic Theatre seen on the play
+## Features of [[Epic Theater|Epic Theatre]] seen on the play
 
-- Brecht used verfremdungseffekt to alienate the audience from the play and think about what is going on. To be able to do that he wanted to break the fourth wall and constantly reminded the audience they are watching a play
+- Brecht used [[Verfremdungseffekt|verfremdungseffekt]] to alienate the audience from the play and think about what is going on. To be able to do that he wanted to break the fourth wall and constantly reminded the audience they are watching a play
 - Episodic play. Title's avoids suspense and help the audience focus on the events on the stage
 - The songs on Brecht plays often comments on action and natural
 - Portrays a word where anything is possible 

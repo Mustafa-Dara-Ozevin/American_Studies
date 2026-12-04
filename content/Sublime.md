@@ -6,7 +6,7 @@ tags:
 ---
 
 
-### From Kant's Critique of Judgement
+### From [[Kant]]'s Critique of Judgement
 
 The beautiful nature is connected with the form of object which has **definite borders**
 The sublime on the other hand is found on shapeless object which is **boundless**
@@ -15,7 +15,7 @@ The satisfaction in the sublime does not involve positive pleasure(admiration, r
 Sublime is a state of mind produced by a certain representation with which the reflective judgement is occupied. Not the object, the state of mind when confronting the object
 
 
-### From Edmund Burke's ideas on sublime and Beautiful
+### From [[Edmund Burke]]'s ideas on sublime and Beautiful
 
 
 Fitted in any sort oto excite the ideas of pain and danger is a source of **sublime**. 
@@ -28,5 +28,5 @@ Astonishment is the state of the soul which all its motions are suspended with s
 
 ## Exam tip
 
-Traces of Sublime in Kubla Khan
+Traces of Sublime in [[Kubla Khan]]
 Main point of the poem 

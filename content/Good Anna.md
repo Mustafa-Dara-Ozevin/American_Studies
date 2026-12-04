@@ -23,11 +23,11 @@ Sallie
 - intentionally uses sub-standard English
 - Considered [[Henry James]] foremost prose stylist in 20th century
 - Was influenced by [[Realism]]
-- [[Matisse]], [[Czanne]], [[Picasso]] was big contributors to her style
+- [[Matisse]], [[Paul Cézanne|Czanne]], [[Picasso]] was big contributors to her style
 - Introduction does not give any hint about the content of the story
 - 
 
-> [[Czanne]] conceived the idea that in composition one thing was as important as another thing. Each part as important the whole... I was obsessed by this ==idea of composition==
+> [[Paul Cézanne|Czanne]] conceived the idea that in composition one thing was as important as another thing. Each part as important the whole... I was obsessed by this ==idea of composition==
 
 *Related:*
 - [[Gertrude Stein]]

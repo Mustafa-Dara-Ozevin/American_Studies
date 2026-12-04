@@ -23,7 +23,7 @@ Plot is organization of events into a meaningful sequence.
 
 - It connects events through cause and effect
 - A plot makes readers ask *not only "What happens next?"* but also *"Why does it happen"*
-- Event should contribute to [[Plot And Structure]] or [[Characterization pt1 || character]]
+- Event should contribute to [[Plot And Structure]] or [[Characterization pt1|character]]
 
 
 ### Story vs Plot

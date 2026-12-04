@@ -6,7 +6,7 @@ tags:
 ---
 
 
-A blend of a fantasy and satire Fitzgerald uses "matter of fact" to describe ridiculous events
+A blend of a fantasy and satire [[F. Scott Fitzgerald|Fitzgerald]] uses "matter of fact" to describe ridiculous events
 
 
 # Modernism 
