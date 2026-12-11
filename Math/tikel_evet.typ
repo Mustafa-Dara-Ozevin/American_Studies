@@ -161,3 +161,22 @@
       -  $p$ \ $q$
       -  $not r$
   ]
+
+= Sonraki hafta
+
++ ${(not p or q) and not r, p or q, q}$
+
+  + $(not p or q) and not r$ B.Ö.
+  + $p or q$ B.Ö.
+  + $q$ B.Ö.
+
+  #listtree[
+    - 4. $not p or q$ \ $not r$
+    - (2)
+      - $not p$ \ (3)
+        - $p$ \ #sym.crossmark
+        - $q$ \ #sym.checkmark
+      - $q$ \ (3)
+        - $p$ \ #sym.checkmark
+        - $q$ \ #sym.checkmark
+  ]

@@ -31,4 +31,20 @@ Parmenides:
 	- Pay almak:
 		- Parmenides: Pay alanlar ideanın tamamından mı yoksa bir kısmından mı pay alıyorlar?
 		- Sokrates: Ya tamamından ya parçasından pay alıyorlar, 3. bir şeçenek yok.
-		- 
+	- 3. Adam problemi: 
+		- 2 tahta var büyük olan daha büyüklikten pay alır. Eğer idealari her çokluğun kendisinden pay aldığı varsayarsak. büyüklük ideası ve büyuk tahta yeni bir çokluk oluşturur ve bunun da bir ideası olması gerekir. Böylece sonsuza kadar geri gider(Ad infinitum)
+		- İdea düşünce ise Konseptüalizm'e yol açar. Eğer İdea düşünce ise dıştaki nesneye benzemesi gerekir ve bu nedenle benzerlikten pay almalıdır. Bu benzerlikler de birbirine benzer bu da yine 3. adam problemine gider
+- En Büyük problem: Bir İdea tikelle nasıl ilişkiye girer ve bunun sonucu ne olur? 
+
+
+[[Timarios Diyaloğu]]: Demogrios adındaki dünyaya şekil veren tanrı bunu idealara bakarak yapıyor 
+
+
+
+### Yüklemleme
+- Galip köledir => X x'tir
+- Platon'a göre bu bilgi bile değildir. En fazla doğru bir kanı olabilir
+- Efendi Kölenin efendisidir - İki farkli idea ilişki içinde olmalıdır
+- Hayvanlar haraketlidir = Tümeller/ideallar arası ilişkiler nasıl mümkün?
+
+- Bilgi fayda için midir? 

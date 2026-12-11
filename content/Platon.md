@@ -21,6 +21,7 @@ aliases:
 - [[Platon Devlet]]
 - [[Parmenides Diyaloğu]]
 -  [[Şölen Diyaloğu]]
+- [[Theaitetos Diyaloğu]]
 ## Notes  
 - Bilgi sorumluluk getirir. Siyaset ile de uğraşmak ister ama [[Atina]]'daki çağın şartları buna izin vermez.
 	- 400'ler tiranlığı
@@ -47,7 +48,7 @@ aliases:
 - Ontoloji(dualizm) => Epistomoloji => Siyasal Ahlak felsefesi
 - [[Parmenides Diyaloğu]] bunun iyi bir örneğidir. Sokrates Parmenides karşısında zor duruma düşer
 - Bunun arkasından:
-	- [[Theaitetos]]
+	- [[Theaitetos Diyaloğu]]
 	- [[Sofist]]
 	- [[Devlet Adamı]]
 - ile yeni bir bilgi ve ahlak felsefesi ortaya koyar. [[Parmenides Diyaloğu]] öncesi ve sonrası olarak iki [[Platon]] düşünülebilir

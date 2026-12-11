@@ -1,11 +1,11 @@
 ---
 epub-source: epub-books/anno/The_Republic-Plato.epub
 created: 2026-12-01
-progress-percent: 0.6519410977242303
-progress-cfi: "epubcfi(/6/22!/4/232/1:86)"
-progress-chapter: Book 4
-last-read: 2026-12-01T12:27:23.581Z
-reading-time: 2h 10m 5s
+progress-percent: 0.7362784471218207
+progress-cfi: "epubcfi(/6/24!/4/822/1:0)"
+progress-chapter: Book 5
+last-read: 2026-12-08T12:31:51.915Z
+reading-time: 3h 48m 23s
 ---
 
 # «The_Republic-Plato» excerpts

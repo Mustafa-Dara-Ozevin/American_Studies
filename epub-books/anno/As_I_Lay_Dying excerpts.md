@@ -1,11 +1,11 @@
 ---
 epub-source: books/As_I_Lay_Dying.epub
 created: 2026-12-04
-progress-percent: 0.17297297297297298
-progress-cfi: "epubcfi(/6/8!/4/688/2/1:0)"
+progress-percent: 0.23783783783783785
+progress-cfi: "epubcfi(/6/8!/4/1240/2/1:220)"
 progress-chapter: Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm
-last-read: 2026-12-04T08:45:12.480Z
-reading-time: 1h 13m 49s
+last-read: 2026-12-11T08:02:18.719Z
+reading-time: 2h 9m 14s
 ---
 
 # «As_I_Lay_Dying» excerpts
@@ -14,7 +14,8 @@ reading-time: 1h 13m 49s
 ## Table of contents
 
 - [[#Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm|Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm]]（9）
-- [[#Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]（4）
+- [[#Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]（13）
+- [[#Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]（1）
 <!-- ob-epub-chapter-toc-end -->
 
 <!-- ob-epub-chapter-body-start -->
@@ -116,6 +117,81 @@ reading-time: 1h 13m 49s
 ---
 
 
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/1132/2/1:0&end=/6/8!/4/1132/2/7:114|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> I light the kitchen lamp. The fish, cut into jagged pieces, bleeds quietly in the pan. I put it into the cupboard quick, listening into the hall, hearing. It took her ten days to die; maybe she dont know it is yet. Maybe she wont go until Cash. Or maybe until Jewel. I take the dish of greens from the cupboard and the bread pan from the cold stove, and I stop, watching the door.
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/1180/2/1:0&end=/6/8!/4/1180/2/1:52|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> "Where's that big fish Bud caught, sister?" he says.
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/874/2/2/1:0&end=/6/8!/4/874/2/2/1:291|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> Jewel's hat droops limp about his neck, channelling water onto the soaked towsack tied about his shoulders as, ankle-deep in the running ditch, he pries with a slipping two-by-four, with a piece of rotting log for fulcrum, at the axle. Jewel, I say, she is dead, Jewel. Addie Bundren is dead
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/808/2/2/1:0&end=/6/8!/4/808/2/2/1:634|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> Jewel, I say. Overhead the day drives level and gray, hiding the sun by a flight of gray spears. In the rain the mules smoke a little, splashed yellow with mud, the off one clinging in sliding lunges to the side of the road above the ditch. The tilted lumber gleams dull yellow, water-soaked and heavy as lead, tilted at a steep angle into the ditch above the broken wheel; about the shattered spokes and about Jewel's, ankles a runnel of yellow neither water nor earth swirls, curving with the yellow road neither of earth nor water, down the hill dissolving into a streaming mass of dark green neither of earth nor sky. Jewel, I say
+
+
+---
+
+
+> [!ob-epub|purple] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/1108/2/1:0&end=/6/8!/4/1108/2/5:1|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> He could do so much for me if he just would. He could do everything for me. It's like everything in the world for me is inside a tub full of guts, so that you wonder how there can be any room in it for anything else very important. He is a big tub of guts and I am a little tub of guts and if there is not any room for , anything else important in a big tub of guts, how can it be room in a little tub of guts. But I know it is there because God gave women a sign when something has happened bad.
+
+
+---
+
+
+> [!ob-epub|purple] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/1120/2/1:0&end=/6/8!/4/1120/2/1:305|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> I would let him come in between me and Lafe, like Darl came in between me and Lafe, and so Lafe is alone too. He is Lafe and I am Dewey Dell, and when mother died I had to go beyond and outside of me and Lafe and Darl to grieve because he could do so much for me and he dont know it. He dont even know it.
+
+<!-- ob-epub-note-type: note -->
+She is ashamed that Darl knows about the private affair between her and Lafe. But also wants Peabody to know it as well since he is the only one who can help her. She is sure about their identity "He is Lafe and I am dewey dell
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/142/2/1:48&end=/6/8!/4/142/2/1:391|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> Vardaman comes back and picks up the fish. It slides out of his hands, smearing wet dirt onto him, and flops down, dirtying itself again, gapmouthed, goggle-eyed, hiding into the dust like it was ashamed of being dead, like it was in a hurry to get back hid again.' Vardaman cusses it. He cusses it like a grown man, standing a-straddle of it.
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/910/2/1:86&end=/6/8!/4/910/2/1:358|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> If I jump off the porch I will be where the fish was, and it all cut up into not-fish now. I can hear the bed and her face and them and I can feel the floor shake when he walks on it that came and did it. That came and did it when she was all right but he came and did it.
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/904/2/1:108&end=/6/8!/4/904/2/1:328|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
+> I can feel where the fish was in the dust. It is cut up into pieces of not-fish now, not-blood on my hands and overalls. Then it wasn't so. It hadn't happened then. And now she is getting so far ahead I cannot catch her.
+
+
+---
+
+
 > [!ob-epub|purple] [[books/As_I_Lay_Dying.epub#cfi=/6/8!/4/346/2/5:149&end=/6/8!/4/346/2/11:152|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]
 > He makes it longways, like a road or a horse or a wagon, but when He aims for something to stay put, He makes it up-and-down ways, like a tree or a man. And so he never aimed for folks to live on a road, because which gets there first, I says, the road or the house? Did you ever know Him to set a road down by a house? I says. No you never, I says, because it's always men cant rest till they gets the house set where everybody that passes in a wagon can spit in the doorway, keeping the folks restless and wanting to get up and go somewheres else when He aimed for them to stay put like a tree or a stand of corn. Because if He'd a aimed for man to be always a-moving and going somewheres else, wouldn't He a put him longways on his belly, like a snake? It stands to reason He would.
+
+
+---
+
+
+## Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/436/2/1:0&end=/6/10!/4/436/2/11:1|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> In a strange room you must empty yourself for sleep. And before you are emptied for sleep, what are you. And when you are emptied for sleep, you are not. And when you are filled with sleep, you never were. I dont know what I am. I dont know if I am or not. Jewel knows he is, because he does not know that he does not know whether he is or not. He cannot empty himself for sleep because he is not what he is and he is what he is not. Beyond the unlamped wall I can hear the rain shaping the wagon that is ours, the load that is no longer theirs that felled and sawed it nor yet theirs that bought it and which is not ours either, lie on our wagon though it does, since only the wind and the rain shape it only to Jewel and me, that are not asleep. And since sleep is is-not and rain and wind are was, it is not. Yet the wagon is, because when the wagon is was, Addie Bundren will not be. And Jewel is, so Addie Bundren must be. And then I must be, or I could not empty myself for sleep in a strange room. And so if I am not emptied yet, I am is.
 <!-- ob-epub-chapter-body-end -->

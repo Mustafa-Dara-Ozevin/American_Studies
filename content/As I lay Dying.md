@@ -15,7 +15,7 @@ A [[Modernist Literature]] Novel by [[William Faulkner]].
 
 ### Gourd Water Scene
 - Anse asks where Jewel is to Darl while Darl is drinking water from Gourd. Before he answers we see his thoughts go from water tasting better after resting in cider, how he liked to drink water in night while everyone is asleep, and his first masturbated when he grew up, wondering if Cash was doing the same thing, His father's splayed feet.
-- [[Freud|Freduian]] Catastration? 
+- [[Freud|Freduian]] Castration? 
 - Darl describes what Jewel is doing without being there: Darl being a seer. 
 
 - [[Picasso]] - Figures on a Beach: Jewel and the Horse 
@@ -96,7 +96,7 @@ Cora's unverbalized level is like a priest giving a sermon
 
 - Anse(Pa) can't work because sweating would kill him from sickness
 	- Is this truth or pretense so he could avoid work
-- Dwey thinks Anse asks too much from neighbors.
+- Dewey thinks Anse asks too much from neighbors.
 - Jewel is aloof
 - Dewey's unverbalized description of Darl resembles Dali's face of war painting. Looking but not seeing
 ![[Pasted image 20261204104629.png]]
@@ -137,47 +137,9 @@ Cora's unverbalized level is like a priest giving a sermon
 
 
 #### Vladimir Kush and Egg
-![[Pasted image 20261204113445.png]]
 
-- Eggs are symbol of fertility and decay
-- Lakes, Nature, man, constructions 
-![[Pasted image 20261204113557.png]]
-
-
-![[Pasted image 20261204113614.png]]
-
-![[Pasted image 20261204113652.png]]
-
-![[Pasted image 20261204113716.png]]
-
-![[Pasted image 20261204113749.png]]
-
-passing of a mother
-
-
-
-#### Addie Bundren as a Fish
-
-![[Pasted image 20261204114159.png]]
-
-![[Pasted image 20261204114226.png]]
-
-![[Pasted image 20261204114234.png]]
-### Surrealism and Faulkner
-- [[Gertrude Stein]] calls herself a verbal portraitist.
-
-***The representation of inner reality:***
-- Faulkner's unverbalized level is similar to surrealists pursuit of expressing a deeper and elemental truth beyond the conscious perception level. 
-- This creates a surrealist construction of reality in which conscious and unconscious realms of experience are completely united, so that the world of dream and fantasy joins the everyday rational world in an absolute reality 
-
-***Use of interior or symbolic landscape:***
-- The world is moved "inside" structured symbolically or metaphorically
-- Realist mode: metonymy or contiguity 
-- Modernist: based on metaphor and substitution 
-- Thus, the exterior world becomes the reflection of the interior; perception extends beyond sight/vision
-
-***Time is moved into the interior as well:***
-- Time becomes psychological time(time as innerly experienced) or symbolic time. Not the historical or railway time of realism. Time is used more complexly as a structuring device through a movement backwards and forwards through time, the juxtaposing of events of different times, and so forth.
+#### [[Addie Bundren as a Fish]]
+### [[Surrealism and Faulkner]]
 
 
 
@@ -194,3 +156,4 @@ passing of a mother
 
 - [ ] Faulkner's Heart in Conflict
 - [ ] Asya Altuğ Faulkner Papers
+- [ ] [[Doreen Fawler Return of the repressed]]

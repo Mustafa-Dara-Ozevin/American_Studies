@@ -20,6 +20,7 @@ ___
 12. [[Truth Tree]]
 13. [[tumel_evet.pdf]]
 14. [[tikel_evet.pdf]]
+15. [[doğruluk_ağacı.pdf]]
 
 Kitaplar:
 - [ ] Graham Priest - Mantık

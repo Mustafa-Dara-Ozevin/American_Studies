@@ -54,4 +54,8 @@ Bulanık Görüntü Alma = Bilgi değeri en düşük. Sanat.
 
 
 
+
+### 
+
+
 [^1]: Gerekçelendirilmiş doğru kanaat

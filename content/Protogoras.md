@@ -35,7 +35,7 @@ En ünlü [[Sofistler]]den
 - Tam bir [[Hukuksal pozitivizm]][^1] değil uzlaşmacı bir tavır var. Şartlar değiştikçe yasalar değişebilir 
 - *Evrensel* veya *Tanrısal* değildir 
 - Bir sitenin kendi yasalarını başkasına dayatma hakkı yoktur
-- Bu göreceli, site temelli ahlak çerçevesi daha çok [[Platon]]'un [[Theaitetos]] diyaloğunda görülür
+- Bu göreceli, site temelli ahlak çerçevesi daha çok [[Platon]]'un [[Theaitetos Diyaloğu]] diyaloğunda görülür
 - [[Protagoras]] diyaloglarında daha çok bir [[siyasal erdem öğretmeni]] olarak sunar
 - [[Aristotle]] siyasal erdemin öğretilebilecek bir şey olmadığını savunuyor
 - Tüm insanlarda eşit **adalet** ve **utanma** duygusu var

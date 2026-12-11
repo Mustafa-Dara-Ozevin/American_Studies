@@ -6,4 +6,7 @@
 5. [[Sokrates]]
 6. [[Platon]]
 	1. [[Menon Diyaloğu]]
+	2. [[Devlet|Platon Devlet]]
+	3. [[Parmenides Diyaloğu]]
+	4. [[]]
 7. [[Küçük Sokratesçi Okullar]]
