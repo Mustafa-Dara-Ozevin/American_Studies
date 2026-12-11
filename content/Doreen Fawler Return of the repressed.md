@@ -8,7 +8,7 @@
 
 ### For Faulkner's characters
 
-Identity meaning originates from what something is not as much as what something is.
+Identity meaning originates from what something is not, as much as what something is.
 
 - Turns his attention back to present, stuck in the mud. "neither earth nor water" description through negative.
 

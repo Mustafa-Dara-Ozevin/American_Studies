@@ -136,12 +136,12 @@ Cora's unverbalized level is like a priest giving a sermon
 > The sun, an hour above the horizon, is poised like a bloody egg upon a crest of thunderheads; the light has turned copper: in the eye portentous, in the nose sulphurous, smelling of lightning. When Peabody comes, they will have to use the rope. He has pussel-gutted himself eating cold greens. With the rope they will haul him up the path, balloon-like up the sulphurous air.
 
 
-#### Vladimir Kush and Egg
+#### [[Vladimir Kush and Egg]
 
 #### [[Addie Bundren as a Fish]]
 ### [[Surrealism and Faulkner]]
 
-
+### [[Doreen Fawler Return of the repressed]]
 
 
 ### Marry Rose - William Faulkner guide
@@ -156,4 +156,3 @@ Cora's unverbalized level is like a priest giving a sermon
 
 - [ ] Faulkner's Heart in Conflict
 - [ ] Asya Altuğ Faulkner Papers
-- [ ] [[Doreen Fawler Return of the repressed]]

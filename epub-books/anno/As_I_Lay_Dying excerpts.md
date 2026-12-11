@@ -2,10 +2,10 @@
 epub-source: books/As_I_Lay_Dying.epub
 created: 2026-12-04
 progress-percent: 0.23783783783783785
-progress-cfi: "epubcfi(/6/8!/4/1240/2/1:220)"
+progress-cfi: "epubcfi(/6/8!/4/1240/2/1:563)"
 progress-chapter: Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm
-last-read: 2026-12-11T08:02:18.719Z
-reading-time: 2h 9m 14s
+last-read: 2026-12-11T08:11:53.459Z
+reading-time: 2h 18m 14s
 ---
 
 # «As_I_Lay_Dying» excerpts
