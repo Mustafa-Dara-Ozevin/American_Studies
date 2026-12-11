@@ -1,11 +1,19 @@
 
 A [[Modernist Literature]] Novel by [[William Faulkner]]. 
-- 
+
 
 - Cora and Vernon Tull: Represent poor, rural, white population  
 - Cash, Jewel, Darl, Anse, Dewey Dell, Vardaman, Addie
 - Peabody, Whitfield, Samston
 
+
+### Marry Rose - William Faulkner guide
+
+3 Levels of language: 
+- ***Spoken level***: Direct dialog from the characters 
+- ***Unspoken Level***: Not speaking out loud but thinking by themselves. Observations made within the limits of the characters available vocab.
+- ***Unverbalized Level***: Often we find characters having thoughts in words which are unlikely to be in the vocab of the characters. Similar to [[Stream of Consciousness]]?
+### Novel
 
 - Did Addie want to be buried in Jefferson or did Family insist?
 - Darl is the major narrator whose repressed feelings was verbalized the most. A seer who sees beyond the physical word. 
@@ -136,23 +144,14 @@ Cora's unverbalized level is like a priest giving a sermon
 > The sun, an hour above the horizon, is poised like a bloody egg upon a crest of thunderheads; the light has turned copper: in the eye portentous, in the nose sulphurous, smelling of lightning. When Peabody comes, they will have to use the rope. He has pussel-gutted himself eating cold greens. With the rope they will haul him up the path, balloon-like up the sulphurous air.
 
 
-#### [[Vladimir Kush and Egg]
+#### [[Vladimir Kush and Egg]]
 
 #### [[Addie Bundren as a Fish]]
 ### [[Surrealism and Faulkner]]
 
 ### [[Doreen Fawler Return of the repressed]]
 
-
-### Marry Rose - William Faulkner guide
-
-3 Levels of language: 
-- ***Spoken level***: Direct dialog from the characters 
-- ***Unspoken Level***: Not speaking out loud but thinking by themselves. Observations made within the limits of the characters available vocab.
-- ***Unverbalized Level***: Often we find characters having thoughts in words which are unlikely to be in the vocab of the characters. Similar to [[Stream of Consciousness]]?
-
-
-- [[Lacanian Theory]] 
+### [[Basic ideas on Lacanian Pyschoanalysis]]
 
 - [ ] Faulkner's Heart in Conflict
 - [ ] Asya Altuğ Faulkner Papers

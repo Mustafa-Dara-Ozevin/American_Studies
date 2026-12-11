@@ -1,11 +1,11 @@
 ---
 epub-source: books/As_I_Lay_Dying.epub
 created: 2026-12-04
-progress-percent: 0.23783783783783785
-progress-cfi: "epubcfi(/6/8!/4/1240/2/1:563)"
-progress-chapter: Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm
-last-read: 2026-12-11T08:11:53.459Z
-reading-time: 2h 18m 14s
+progress-percent: 0.8918918918918919
+progress-cfi: "epubcfi(/6/20!/4/2[calibre_toc_9]/2/1:0)"
+progress-chapter: Cash
+last-read: 2026-12-11T08:43:28.754Z
+reading-time: 2h 34m 54s
 ---
 
 # «As_I_Lay_Dying» excerpts
@@ -15,7 +15,9 @@ reading-time: 2h 18m 14s
 
 - [[#Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm|Darl As_I_Lay_Dying_-_William_Faulkner_split_001.htm]]（9）
 - [[#Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm|Tull As_I_Lay_Dying_-_William_Faulkner_split_002.htm]]（13）
-- [[#Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]（1）
+- [[#Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]（4）
+- [[#Darl As_I_Lay_Dying_-_William_Faulkner_split_004.htm|Darl As_I_Lay_Dying_-_William_Faulkner_split_004.htm]]（1）
+- [[#Vardaman As_I_Lay_Dying_-_William_Faulkner_split_007.htm|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_007.htm]]（1）
 <!-- ob-epub-chapter-toc-end -->
 
 <!-- ob-epub-chapter-body-start -->
@@ -194,4 +196,46 @@ She is ashamed that Darl knows about the private affair between her and Lafe. Bu
 
 > [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/436/2/1:0&end=/6/10!/4/436/2/11:1|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
 > In a strange room you must empty yourself for sleep. And before you are emptied for sleep, what are you. And when you are emptied for sleep, you are not. And when you are filled with sleep, you never were. I dont know what I am. I dont know if I am or not. Jewel knows he is, because he does not know that he does not know whether he is or not. He cannot empty himself for sleep because he is not what he is and he is what he is not. Beyond the unlamped wall I can hear the rain shaping the wagon that is ours, the load that is no longer theirs that felled and sawed it nor yet theirs that bought it and which is not ours either, lie on our wagon though it does, since only the wind and the rain shape it only to Jewel and me, that are not asleep. And since sleep is is-not and rain and wind are was, it is not. Yet the wagon is, because when the wagon is was, Addie Bundren will not be. And Jewel is, so Addie Bundren must be. And then I must be, or I could not empty myself for sleep in a strange room. And so if I am not emptied yet, I am is.
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/10/2/1:0&end=/6/10!/4/10/2/7:5|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> When they get it finished they are going to put her in it and then for a long time I couldn't say it. I saw the dark stand up and go whirling away and I said "Are you going to nail her up in it, Cash? Cash? Cash?” I got shut up in the crib the new door it was too heavy for me it went shut I couldn't breathe because the rat was breathing up all the air. I said "Are you going to nail it shut, Cash? Nail it? Nail it?"
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/22/2/1:0&end=/6/10!/4/22/2/13:101|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> Dewey Dell said we will get some bananas. The train is behind the glass, red on the track. When it runs the track shines on and off. Pa said flour and sugar and coffee costs so much. Because I am a country boy because boys in town. Bicycles. Why do flour and sugar and coffee cost so much when he is a country boy. "Wouldn't you ruther have some bananas instead?" Bananas are gone, eaten. Gone. When it runs on the track shines again. "Why aint I a town boy, pa?" I said. God made me. I did not said to God to made me in the country. If He can make the train, why cant He make them all in the town because flour and sugar and coffee. "Wouldn't you ruther have bananas?"
+
+
+---
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/1336/2/1:0&end=/6/10!/4/1336/2/3:156|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> We are going to town. Dewey Dell says it wont be sold because it belongs to Santa Claus and he taken it back with him until next Christmas. Then it will be behind the glass again, shining with waiting.
+
+
+---
+
+
+## Darl As_I_Lay_Dying_-_William_Faulkner_split_004.htm
+
+> [!ob-epub|red] [[books/As_I_Lay_Dying.epub#cfi=/6/12!/4/532/2/1:0&end=/6/12!/4/532/2/1:131|Darl As_I_Lay_Dying_-_William_Faulkner_split_004.htm]]
+> Darl says, "Look, Jewel." But He is not looking at me. He is looking at the sky. He buzzard is as still as if He were nailed to it.
+
+<!-- ob-epub-note-type: question -->
+Why should he?
+
+
+---
+
+
+## Vardaman As_I_Lay_Dying_-_William_Faulkner_split_007.htm
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/18!/4/892/2/1:175&end=/6/18!/4/892/2/1:288|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_007.htm]]
+> In Jefferson it is red on the track behind the glass. The track goes shining round and round. Dewey Dell says so.
 <!-- ob-epub-chapter-body-end -->

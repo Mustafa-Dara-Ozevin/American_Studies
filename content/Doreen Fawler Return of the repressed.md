@@ -1,9 +1,32 @@
 - Le homlet= Little man. Omlet: Shapeless egg. Imaginary precedes the language 
 - Language is insufficent for pre-oedipal state
 
+![[Faulkner's Heart in Conflict.pdf]]
+
+### Mastery of Loss
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/10/2/1:0&end=/6/10!/4/10/2/7:5|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> When they get it finished they are going to put her in it and then for a long time I couldn't say it. I saw the dark stand up and go whirling away and I said "Are you going to nail her up in it, Cash? Cash? Cash?” I got shut up in the crib the new door it was too heavy for me it went shut I couldn't breathe because the rat was breathing up all the air. I said "Are you going to nail it shut, Cash? Nail it? Nail it?"
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/18!/4/892/2/1:175&end=/6/18!/4/892/2/1:288|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_007.htm]]
+> In Jefferson it is red on the track behind the glass. The track goes shining round and round. Dewey Dell says so.
+
+
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/22/2/1:0&end=/6/10!/4/22/2/13:101|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> Dewey Dell said we will get some bananas. The train is behind the glass, red on the track. When it runs the track shines on and off. Pa said flour and sugar and coffee costs so much. Because I am a country boy because boys in town. Bicycles. Why do flour and sugar and coffee cost so much when he is a country boy. "Wouldn't you ruther have some bananas instead?" Bananas are gone, eaten. Gone. When it runs on the track shines again. "Why aint I a town boy, pa?" I said. God made me. I did not said to God to made me in the country. If He can make the train, why cant He make them all in the town because flour and sugar and coffee. "Wouldn't you ruther have bananas?"
+
+- Banana, coffee, sugar examples of object petit a.
+- Questions his ability to posses or not posses because he is not sure of his posession of mother anymore.
+
+> [!ob-epub|yellow] [[books/As_I_Lay_Dying.epub#cfi=/6/10!/4/1336/2/1:0&end=/6/10!/4/1336/2/3:156|Vardaman As_I_Lay_Dying_-_William_Faulkner_split_003.htm]]
+> We are going to town. Dewey Dell says it wont be sold because it belongs to Santa Claus and he taken it back with him until next Christmas. Then it will be behind the glass again, shining with waiting.
+
 
 
 ### [[Basic ideas on Lacanian Pyschoanalysis]]
+
+
 
 
 ### For Faulkner's characters
